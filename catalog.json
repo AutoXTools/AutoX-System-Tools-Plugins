@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1795883821,
+  "updated_epoch": 1795895777,
   "packages": [
     {
       "id": "aha",
@@ -74,8 +74,8 @@
       "subtitle": "Improved system bootup experience",
       "author": "Autox",
       "category": "tweak",
-      "version": "0.16",
-      "size": "17.2 KB",
+      "version": "0.17",
+      "size": "17.7 KB",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_disclaimer.zip",
       "target": "autox_disclaimer.sh",
