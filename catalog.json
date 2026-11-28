@@ -1,21 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1795897061,
+  "updated_epoch": 1795897095,
   "packages": [
-    {
-      "id": "stitcher",
-      "title": "Remove Stitcher Service",
-      "subtitle": "Improved system bootup experience",
-      "author": "AutoX Developer Network",
-      "category": "tweak",
-      "version": "0.12",
-      "size": "16.6 KB",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_stitcher.zip",
-      "target": "autox_stitcher.sh",
-      "status": "AVAILABLE"
-    },
     {
       "id": "xm",
       "title": "Disable SiriusXM Service",
@@ -30,5 +17,5 @@
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-11-28T20:17:41.971Z"
+  "updated_at": "2026-11-28T20:18:15.279Z"
 }
