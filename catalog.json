@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-11-27T17:55:09.826Z",
-  "updated_epoch": 1795802109,
+  "updated_at": "2026-11-28T20:00:47.025Z",
+  "updated_epoch": 1795896047,
   "packages": [
     {
       "id": "ssh",
@@ -41,15 +41,22 @@
       "subtitle": "Improved system bootup experience",
       "author": "Autox",
       "category": "tweak",
-      "version": "0.15",
-      "size": "15.2 KB",
+      "version": "0.17",
+      "size": "17.7 KB",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_disclaimer.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_disclaimer.sh",
       "status": "AVAILABLE",
       "download_path": "autox_disclaimer.zip",
-      "sha256": "cc02f044e231c990587ad125a6e59c6fe2c3ddd19461de337b2613c357bf0f7c",
+      "sha256": "0677f7dc5c91d88a036a85c31a1a6965b0bc2aac51fc5b80da3edcc5b8b0188f",
       "versions": [
+        {
+          "version": "0.17",
+          "path": "archive/autox_disclaimer/autox_disclaimer_v0.17.zip",
+          "sha256": "0677f7dc5c91d88a036a85c31a1a6965b0bc2aac51fc5b80da3edcc5b8b0188f",
+          "released_at": "2026-11-28T20:00:47.025Z",
+          "notes": ""
+        },
         {
           "version": "0.15",
           "path": "archive/autox_disclaimer/autox_disclaimer_v0.15.zip",
