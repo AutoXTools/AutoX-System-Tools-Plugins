@@ -1,15 +1,15 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1795977892,
+  "updated_epoch": 1795977999,
   "packages": [
     {
       "id": "dvdcdtv",
-      "title": "Disable DVD, CD & TV",
-      "subtitle": "Stops jcidvd/jciCD/jcitv, removes UIA 26/27/28",
-      "author": "AutoX Developer Network",
+      "title": "Disable DVD, CD & TV Services",
+      "subtitle": "Improves system bootup experience.",
+      "author": "AutoX",
       "category": "tweak",
-      "version": "0.11",
+      "version": "0.12",
       "size": "22.1 KB",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_dvdcdtv.zip",
