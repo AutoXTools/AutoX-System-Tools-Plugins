@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-11-29T16:50:53.848Z",
-  "updated_epoch": 1795971053,
+  "updated_at": "2026-11-29T17:07:26.722Z",
+  "updated_epoch": 1795972046,
   "packages": [
     {
       "id": "ssh",
@@ -162,6 +162,30 @@
           "path": "archive/autox_nolog/autox_nolog_v0.12.zip",
           "sha256": "d904b7598146faa0cc9085435b59134fad24da253c0fbd1be15efecb6f483b33",
           "released_at": "2026-11-29T16:50:53.848Z",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "pandora",
+      "title": "Disable Pandora Service",
+      "subtitle": "Improved system bootup experience",
+      "author": "AutoX",
+      "category": "tweak",
+      "version": "0.13",
+      "size": "20.9 KB",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "plugins/autox_pandora.sh",
+      "target": "/tmp/mnt/data_persist/autox/plugins/autox_pandora.sh",
+      "status": "AVAILABLE",
+      "download_path": "autox_pandora.zip",
+      "sha256": "f1e3deaa4b25f6a13fa56e02de08bff956056e3879d7d642b76041c7a327dbcf",
+      "versions": [
+        {
+          "version": "0.13",
+          "path": "archive/autox_pandora/autox_pandora_v0.13.zip",
+          "sha256": "f1e3deaa4b25f6a13fa56e02de08bff956056e3879d7d642b76041c7a327dbcf",
+          "released_at": "2026-11-29T17:07:26.722Z",
           "notes": ""
         }
       ]
