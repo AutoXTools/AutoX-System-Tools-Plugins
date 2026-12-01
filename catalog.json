@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796145147,
+  "updated_epoch": 1796145613,
   "packages": [
     {
       "id": "dvdcdtv",
@@ -15,20 +15,7 @@
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_dvdcdtv.zip",
       "target": "autox_dvdcdtv.sh",
       "status": "AVAILABLE"
-    },
-    {
-      "id": "wifi",
-      "title": "Enable Wi-Fi Service",
-      "subtitle": "Quick press enable / disable, hold to configure",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.17",
-      "size": "76.2 KB",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_wifi.zip",
-      "target": "autox_wifi.sh",
-      "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-11-29T17:08:35.398Z"
+  "updated_at": "2026-12-01T17:20:13.532Z"
 }
