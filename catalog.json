@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-11-29T17:08:35.398Z",
-  "updated_epoch": 1795972115,
+  "updated_at": "2026-12-01T17:20:13.532Z",
+  "updated_epoch": 1796145613,
   "packages": [
     {
       "id": "ssh",
@@ -93,15 +93,22 @@
       "subtitle": "Quick press enable / disable, hold to configure",
       "author": "AutoX",
       "category": "core",
-      "version": "0.16",
-      "size": "73.8 KB",
+      "version": "0.17",
+      "size": "76.2 KB",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_wifi.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_wifi.sh",
       "status": "AVAILABLE",
       "download_path": "autox_wifi.zip",
-      "sha256": "3f5ac74d3bb9ba82b84f3391618df14c1483eff4a56b79e344996381bae305bc",
+      "sha256": "5f830efe76d6c42890770fd5546f5ccd14d94eb6efffb2f1cf28518112a72b3c",
       "versions": [
+        {
+          "version": "0.17",
+          "path": "archive/autox_wifi/autox_wifi_v0.17.zip",
+          "sha256": "5f830efe76d6c42890770fd5546f5ccd14d94eb6efffb2f1cf28518112a72b3c",
+          "released_at": "2026-12-01T17:20:13.532Z",
+          "notes": ""
+        },
         {
           "version": "0.16",
           "path": "archive/autox_wifi/autox_wifi_v0.16.zip",
