@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796395309,
+  "updated_epoch": 1796395864,
   "packages": [
     {
       "id": "touchscreen",
@@ -15,20 +15,7 @@
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_touchscreen.zip",
       "target": "autox_touchscreen.sh",
       "status": "AVAILABLE"
-    },
-    {
-      "id": "drive",
-      "title": "Drive Tools",
-      "subtitle": "Internal storage, SD and USB telemetry",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.12",
-      "size": "48.7 KB",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_drive.zip",
-      "target": "autox_drive.sh",
-      "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-03T22:12:43.607Z"
+  "updated_at": "2026-12-04T14:51:04.450Z"
 }
