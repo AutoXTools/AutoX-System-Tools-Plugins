@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796487822,
+  "updated_epoch": 1796488173,
   "packages": [
     {
       "id": "touchscreen",
@@ -49,13 +49,13 @@
       "author": "AutoX",
       "category": "core",
       "version": "0.18",
-      "size": 79633,
-      "md5": "82e65b775eab965f61e754627c68c308",
+      "size": 79790,
+      "md5": "9d307d0f05a243df9c677d5a366f3c19",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_wifi.zip",
       "target": "autox_wifi.sh",
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-04T20:29:41.552Z"
+  "updated_at": "2026-12-05T16:29:33.921Z"
 }
