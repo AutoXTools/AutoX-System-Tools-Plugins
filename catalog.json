@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796497305,
+  "updated_epoch": 1796497575,
   "packages": [
     {
       "id": "touchscreen",
@@ -10,13 +10,13 @@
       "author": "AutoX",
       "category": "access",
       "version": "0.11",
-      "size": 19923,
-      "md5": "d25b8c3a7be3f8957526578b9890d40d",
+      "size": 20056,
+      "md5": "794e128f336127d8ed1cb3b53e70c4e3",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_touchscreen.zip",
       "target": "autox_touchscreen.sh",
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-05T19:01:45.717Z"
+  "updated_at": "2026-12-05T19:06:15.165Z"
 }
