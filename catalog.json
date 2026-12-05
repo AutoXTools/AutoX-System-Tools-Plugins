@@ -1,24 +1,32 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-05T19:22:39.183Z",
-  "updated_epoch": 1796498559,
+  "updated_at": "2026-12-05T19:38:03.090Z",
+  "updated_epoch": 1796499483,
   "packages": [
     {
       "id": "ssh",
       "title": "Enable SSH Service",
       "subtitle": "Open port 36000 for access",
       "author": "AutoX",
-      "category": "tweak",
-      "version": "0.14",
-      "size": "23.8 KB",
+      "category": "access",
+      "version": "0.15",
+      "size": 25759,
+      "md5": "afe33752b39f1ea24f78b34ac79e18f6",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_ssh.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_ssh.sh",
       "status": "AVAILABLE",
       "download_path": "autox_ssh.zip",
-      "sha256": "89e2da59cd73e7f52ffff43bcfdba268fbbb01fea9a4b8b50f306ded2b3b28f2",
+      "sha256": "79ed35e19bb5150e660f23ce3952ac509c4328ee0cf5c287ff22d7a35e8de56e",
       "versions": [
+        {
+          "version": "0.15",
+          "path": "archive/autox_ssh/autox_ssh_v0.15.zip",
+          "sha256": "79ed35e19bb5150e660f23ce3952ac509c4328ee0cf5c287ff22d7a35e8de56e",
+          "released_at": "2026-12-05T19:38:03.090Z",
+          "notes": ""
+        },
         {
           "version": "0.14",
           "path": "archive/autox_ssh/autox_ssh_v0.14.zip",
