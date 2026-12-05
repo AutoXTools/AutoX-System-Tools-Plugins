@@ -1,7 +1,22 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796497676,
-  "packages": [],
+  "updated_epoch": 1796497723,
+  "packages": [
+    {
+      "id": "touchscreen",
+      "title": "Touchscreen Unlock",
+      "subtitle": "Touchscreen use while driving",
+      "author": "AutoX",
+      "category": "access",
+      "version": "0.14",
+      "size": 19826,
+      "md5": "b0f91246b4cc7c06532afe795e02ffa3",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_touchscreen.zip",
+      "target": "autox_touchscreen.sh",
+      "status": "AVAILABLE"
+    }
+  ],
   "updated_at": "2026-12-05T19:07:56.575Z"
 }
