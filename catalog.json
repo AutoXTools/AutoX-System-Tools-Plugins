@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-05T18:56:35.594Z",
-  "updated_epoch": 1796496995,
+  "updated_at": "2026-12-05T19:01:45.717Z",
+  "updated_epoch": 1796497305,
   "packages": [
     {
       "id": "ssh",
@@ -172,17 +172,25 @@
       "id": "stitcher",
       "title": "Remove Stitcher Service",
       "subtitle": "Improved system bootup experience",
-      "author": "AutoX Developer Network",
-      "category": "tweak",
-      "version": "0.14",
-      "size": "19.2 KB",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.15",
+      "size": 19508,
+      "md5": "d8649993674fe84d289dec8670145ab6",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_stitcher.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_stitcher.sh",
       "status": "AVAILABLE",
       "download_path": "autox_stitcher.zip",
-      "sha256": "62cd911890da602738a056c23c3c8013861896e1cf2bdfa9b426feba5ddb5222",
+      "sha256": "7fc85c8fecc453932ab2b529d30df4ca9e9f635e6ea9f1e1f63f17d9a57245d5",
       "versions": [
+        {
+          "version": "0.15",
+          "path": "archive/autox_stitcher/autox_stitcher_v0.15.zip",
+          "sha256": "7fc85c8fecc453932ab2b529d30df4ca9e9f635e6ea9f1e1f63f17d9a57245d5",
+          "released_at": "2026-12-05T19:01:45.717Z",
+          "notes": ""
+        },
         {
           "version": "0.14",
           "path": "archive/autox_stitcher/autox_stitcher_v0.14.zip",
