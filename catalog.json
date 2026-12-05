@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796488173,
+  "updated_epoch": 1796488176,
   "packages": [
     {
       "id": "touchscreen",
@@ -41,21 +41,7 @@
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_aha.zip",
       "target": "autox_aha.sh",
       "status": "AVAILABLE"
-    },
-    {
-      "id": "wifi",
-      "title": "Enable Wi-Fi Service",
-      "subtitle": "Quick press enable / disable, hold to configure",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.18",
-      "size": 79790,
-      "md5": "9d307d0f05a243df9c677d5a366f3c19",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_wifi.zip",
-      "target": "autox_wifi.sh",
-      "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-05T16:29:33.921Z"
+  "updated_at": "2026-12-05T16:29:36.540Z"
 }
