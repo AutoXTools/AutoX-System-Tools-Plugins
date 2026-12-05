@@ -1,22 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796514704,
-  "packages": [
-    {
-      "id": "nolog",
-      "title": "Disable Logging Service",
-      "subtitle": "Improved system bootup experience",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.13",
-      "size": 20579,
-      "md5": "95faeb3b0db3a9a6a4c98da8ff88f34e",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_nolog.zip",
-      "target": "autox_nolog.sh",
-      "status": "AVAILABLE"
-    }
-  ],
-  "updated_at": "2026-12-05T20:03:32.878Z"
+  "updated_epoch": 1796514723,
+  "packages": [],
+  "updated_at": "2026-12-05T23:52:03.410Z"
 }
