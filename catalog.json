@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-05T18:04:27.604Z",
-  "updated_epoch": 1796493867,
+  "updated_at": "2026-12-05T18:07:42.650Z",
+  "updated_epoch": 1796494062,
   "packages": [
     {
       "id": "ssh",
@@ -139,16 +139,23 @@
       "subtitle": "Improved system bootup experience",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.14",
+      "version": "0.16",
       "size": 20308,
-      "md5": "423e0ad8a41d9ed04011fcf6b12d6eb0",
+      "md5": "1d4470ca41b29bd6ae6628c0bff11d80",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_aha.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_aha.sh",
       "status": "AVAILABLE",
       "download_path": "autox_aha.zip",
-      "sha256": "4e0fbad0fb738d33334683ff8c8c3aa5eb6ded085c3e3fd29ddfbc4f9fdc9576",
+      "sha256": "bbd86323e0fe9434470c6675a8d6b49a5a131c61d1c3bcdb7e951328af62e359",
       "versions": [
+        {
+          "version": "0.16",
+          "path": "archive/autox_aha/autox_aha_v0.16.zip",
+          "sha256": "bbd86323e0fe9434470c6675a8d6b49a5a131c61d1c3bcdb7e951328af62e359",
+          "released_at": "2026-12-05T18:07:42.650Z",
+          "notes": ""
+        },
         {
           "version": "0.14",
           "path": "archive/autox_aha/autox_aha_v0.14.zip",
