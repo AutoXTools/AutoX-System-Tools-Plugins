@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-05T16:29:36.540Z",
-  "updated_epoch": 1796488176,
+  "updated_at": "2026-12-05T18:04:27.604Z",
+  "updated_epoch": 1796493867,
   "packages": [
     {
       "id": "ssh",
@@ -138,16 +138,24 @@
       "title": "Remove Aha Service",
       "subtitle": "Improved system bootup experience",
       "author": "AutoX",
-      "category": "tweak",
-      "version": "0.13",
-      "size": "19.9 KB",
+      "category": "trim",
+      "version": "0.14",
+      "size": 20308,
+      "md5": "423e0ad8a41d9ed04011fcf6b12d6eb0",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_aha.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_aha.sh",
       "status": "AVAILABLE",
       "download_path": "autox_aha.zip",
-      "sha256": "70cd44a7ba6a08aa061086d95b2c7da91b5027cdc8c26f443e85e2758c99a77f",
+      "sha256": "4e0fbad0fb738d33334683ff8c8c3aa5eb6ded085c3e3fd29ddfbc4f9fdc9576",
       "versions": [
+        {
+          "version": "0.14",
+          "path": "archive/autox_aha/autox_aha_v0.14.zip",
+          "sha256": "4e0fbad0fb738d33334683ff8c8c3aa5eb6ded085c3e3fd29ddfbc4f9fdc9576",
+          "released_at": "2026-12-05T18:04:27.604Z",
+          "notes": ""
+        },
         {
           "version": "0.13",
           "path": "archive/autox_aha/autox_aha_v0.13.zip",
