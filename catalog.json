@@ -1,7 +1,22 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796499483,
-  "packages": [],
+  "updated_epoch": 1796500992,
+  "packages": [
+    {
+      "id": "dvdcdtv",
+      "title": "Disable DVD, CD & TV Services",
+      "subtitle": "Improves system bootup experience.",
+      "author": "AutoX",
+      "category": "access",
+      "version": "0.13",
+      "size": 22918,
+      "md5": "bc7ead514aa9a65c0d5ea8d7664efcac",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_dvdcdtv.zip",
+      "target": "autox_dvdcdtv.sh",
+      "status": "AVAILABLE"
+    }
+  ],
   "updated_at": "2026-12-05T19:38:03.090Z"
 }
