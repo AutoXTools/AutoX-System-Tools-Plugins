@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-05T19:38:03.090Z",
-  "updated_epoch": 1796499483,
+  "updated_at": "2026-12-05T20:03:32.878Z",
+  "updated_epoch": 1796501012,
   "packages": [
     {
       "id": "ssh",
@@ -237,16 +237,24 @@
       "title": "Disable DVD, CD & TV Services",
       "subtitle": "Improves system bootup experience.",
       "author": "AutoX",
-      "category": "tweak",
-      "version": "0.12",
-      "size": "22.2 KB",
+      "category": "trim",
+      "version": "0.13",
+      "size": 23044,
+      "md5": "31df3e8621da9ae0f14a7af04b55b60d",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_dvdcdtv.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_dvdcdtv.sh",
       "status": "AVAILABLE",
       "download_path": "autox_dvdcdtv.zip",
-      "sha256": "05a6150b45243c45a10c90c023ff0379cc315ade05ba0f1081a4add9fc0dbafd",
+      "sha256": "4755b534ffacf26100d8f75be569f4cc9d4a565c316440aec8433acd4267afa2",
       "versions": [
+        {
+          "version": "0.13",
+          "path": "archive/autox_dvdcdtv/autox_dvdcdtv_v0.13.zip",
+          "sha256": "4755b534ffacf26100d8f75be569f4cc9d4a565c316440aec8433acd4267afa2",
+          "released_at": "2026-12-05T20:03:32.878Z",
+          "notes": ""
+        },
         {
           "version": "0.12",
           "path": "archive/autox_dvdcdtv/autox_dvdcdtv_v0.12.zip",
