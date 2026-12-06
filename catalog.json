@@ -1,22 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796580657,
-  "packages": [
-    {
-      "id": "wifi",
-      "title": "Enable Wi-Fi",
-      "subtitle": "Hold to configure or quick press",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.20",
-      "size": 85639,
-      "md5": "d4d40d011da85c834f2c3a2a7fe1e8cc",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_wifi.zip",
-      "target": "autox_wifi.sh",
-      "status": "AVAILABLE"
-    }
-  ],
-  "updated_at": "2026-12-06T18:10:57.087Z"
+  "updated_epoch": 1796580661,
+  "packages": [],
+  "updated_at": "2026-12-06T18:11:01.431Z"
 }
