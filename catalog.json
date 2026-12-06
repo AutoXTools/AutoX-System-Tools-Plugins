@@ -1,7 +1,22 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796573288,
-  "packages": [],
+  "updated_epoch": 1796574984,
+  "packages": [
+    {
+      "id": "ssh",
+      "title": "Enable SSH",
+      "subtitle": "Uses port 36000",
+      "author": "AutoX",
+      "category": "access",
+      "version": "0.16",
+      "size": 25595,
+      "md5": "e66599ab7583bd1da67ec3be7e68e5ab",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_ssh.zip",
+      "target": "autox_ssh.sh",
+      "status": "AVAILABLE"
+    }
+  ],
   "updated_at": "2026-12-06T16:08:08.252Z"
 }
