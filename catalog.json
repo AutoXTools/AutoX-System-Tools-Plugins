@@ -1,7 +1,22 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796589554,
-  "packages": [],
+  "updated_epoch": 1796593904,
+  "packages": [
+    {
+      "id": "xm",
+      "title": "Disable SiriusXM",
+      "subtitle": "Improve bootup experience",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.16",
+      "size": 25057,
+      "md5": "298e93a88e177d077bdd3812f2f0e583",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_xm.zip",
+      "target": "autox_xm.sh",
+      "status": "AVAILABLE"
+    }
+  ],
   "updated_at": "2026-12-06T20:39:14.436Z"
 }
