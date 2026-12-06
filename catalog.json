@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-06T00:11:38.117Z",
-  "updated_epoch": 1796515898,
+  "updated_at": "2026-12-06T16:08:08.252Z",
+  "updated_epoch": 1796573288,
   "packages": [
     {
       "id": "ssh",
@@ -45,20 +45,27 @@
     },
     {
       "id": "wifi",
-      "title": "Enable Wi-Fi Service",
-      "subtitle": "Quick press enable / disable, hold to configure",
+      "title": "Enable Wi-Fi",
+      "subtitle": "Hold to configure or quick press",
       "author": "AutoX",
       "category": "core",
-      "version": "0.18",
-      "size": 79759,
-      "md5": "847832b08aa6d4d63615fa8c7f14d097",
+      "version": "0.19",
+      "size": 79745,
+      "md5": "df54ac3958a4a212a970b6c9eaef36ae",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_wifi.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_wifi.sh",
       "status": "AVAILABLE",
       "download_path": "autox_wifi.zip",
-      "sha256": "f1ea9fa28a812fa9dd386f4de49178f85ca29cadd53082492fc4eb9d110dd8bd",
+      "sha256": "3ef49a715e8ba49e781702038f0823fc2a2ba8265130d22f46d63e24e632a7eb",
       "versions": [
+        {
+          "version": "0.19",
+          "path": "archive/autox_wifi/autox_wifi_v0.19.zip",
+          "sha256": "3ef49a715e8ba49e781702038f0823fc2a2ba8265130d22f46d63e24e632a7eb",
+          "released_at": "2026-12-06T16:08:08.252Z",
+          "notes": ""
+        },
         {
           "version": "0.18",
           "path": "archive/autox_wifi/autox_wifi_v0.18.zip",
