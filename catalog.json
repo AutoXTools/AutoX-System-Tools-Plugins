@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-06T18:11:01.431Z",
-  "updated_epoch": 1796580661,
+  "updated_at": "2026-12-06T18:59:59.249Z",
+  "updated_epoch": 1796583599,
   "packages": [
     {
       "id": "ssh",
@@ -56,16 +56,23 @@
       "subtitle": "Hold to configure or quick press",
       "author": "AutoX",
       "category": "core",
-      "version": "0.20",
-      "size": 85608,
-      "md5": "b6e3d06074980cbd6552f15f79b1d644",
+      "version": "0.21",
+      "size": 86076,
+      "md5": "8509e9117167c1338a865f0aca3acdd9",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_wifi.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_wifi.sh",
       "status": "AVAILABLE",
       "download_path": "autox_wifi.zip",
-      "sha256": "64021f3508da9ce1cc859f87dc7407f207cd5c9c274392703a16ab7df490dbde",
+      "sha256": "b625c6d9f4770c5d1c9deb6ced35e03f23312bfe71b34e84c81f99cb86feb9a6",
       "versions": [
+        {
+          "version": "0.21",
+          "path": "archive/autox_wifi/autox_wifi_v0.21.zip",
+          "sha256": "b625c6d9f4770c5d1c9deb6ced35e03f23312bfe71b34e84c81f99cb86feb9a6",
+          "released_at": "2026-12-06T18:59:59.249Z",
+          "notes": ""
+        },
         {
           "version": "0.20",
           "path": "archive/autox_wifi/autox_wifi_v0.20.zip",
