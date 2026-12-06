@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-06T20:39:14.436Z",
-  "updated_epoch": 1796589554,
+  "updated_at": "2026-12-06T21:52:12.828Z",
+  "updated_epoch": 1796593932,
   "packages": [
     {
       "id": "ssh",
@@ -268,19 +268,27 @@
     },
     {
       "id": "xm",
-      "title": "Disable SiriusXM Service",
-      "subtitle": "Improved system bootup experience",
+      "title": "Disable SiriusXM",
+      "subtitle": "Improve bootup experience",
       "author": "AutoX",
-      "category": "tweak",
-      "version": "0.15",
-      "size": "21.8 KB",
+      "category": "trim",
+      "version": "0.16",
+      "size": 25183,
+      "md5": "f81772a0a68d5016bdf0f313edcea9c5",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_xm.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_xm.sh",
       "status": "AVAILABLE",
       "download_path": "autox_xm.zip",
-      "sha256": "066126eda7630fdc74d134118e0ff30a0f0d132e2b29f1840aae09322135c408",
+      "sha256": "15aed7f28d05462dd975afa0f29bd7552fc0a0c19f161733268598f299643514",
       "versions": [
+        {
+          "version": "0.16",
+          "path": "archive/autox_xm/autox_xm_v0.16.zip",
+          "sha256": "15aed7f28d05462dd975afa0f29bd7552fc0a0c19f161733268598f299643514",
+          "released_at": "2026-12-06T21:52:12.828Z",
+          "notes": ""
+        },
         {
           "version": "0.15",
           "path": "archive/autox_xm/autox_xm_v0.15.zip",
