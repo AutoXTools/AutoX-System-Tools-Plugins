@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-07T21:45:06.656Z",
-  "updated_epoch": 1796679906,
+  "updated_at": "2026-12-07T22:47:13.962Z",
+  "updated_epoch": 1796683633,
   "packages": [
     {
       "id": "ssh",
@@ -411,6 +411,31 @@
           "path": "archive/autox_touchscreen/autox_touchscreen_v0.14.zip",
           "sha256": "cb790b342b2b03df1050e77022c655c12b28855adfd074e906396dab3bd23b7f",
           "released_at": "2026-12-05T19:22:39.183Z",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "disclaimer",
+      "title": "Remove Disclaimer",
+      "subtitle": "Improved bootup experience",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.23",
+      "size": 21525,
+      "md5": "02e70394baf8ff33e8899e0a0dfe0d4a",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "plugins/autox_disclaimer.sh",
+      "target": "/tmp/mnt/data_persist/autox/plugins/autox_disclaimer.sh",
+      "status": "AVAILABLE",
+      "download_path": "autox_disclaimer.zip",
+      "sha256": "bb43e85f9140846e1c1a5ebedf4f693371320cfd1cbab2772bf64cb679db2f33",
+      "versions": [
+        {
+          "version": "0.23",
+          "path": "archive/autox_disclaimer/autox_disclaimer_v0.23.zip",
+          "sha256": "bb43e85f9140846e1c1a5ebedf4f693371320cfd1cbab2772bf64cb679db2f33",
+          "released_at": "2026-12-07T22:47:13.962Z",
           "notes": ""
         }
       ]
