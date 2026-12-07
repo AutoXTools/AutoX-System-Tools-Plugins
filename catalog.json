@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-06T21:52:12.828Z",
-  "updated_epoch": 1796593932,
+  "updated_at": "2026-12-07T14:29:22.363Z",
+  "updated_epoch": 1796653762,
   "packages": [
     {
       "id": "ssh",
@@ -10,16 +10,23 @@
       "subtitle": "Uses port 36000",
       "author": "AutoX",
       "category": "access",
-      "version": "0.18",
-      "size": 29460,
-      "md5": "233e116d3b8229e9c769abfc53d59c02",
+      "version": "0.19",
+      "size": 30478,
+      "md5": "ffb2cee8c7a42e0308c3597d3803ed00",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_ssh.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_ssh.sh",
       "status": "AVAILABLE",
       "download_path": "autox_ssh.zip",
-      "sha256": "5881eb6f03fe3835c023c29986af6615ac61d3bd545f06611855bb4e6993313a",
+      "sha256": "73570f244cdf241c048e44a680c7794f13719ea8e56ede46843d28ccd86230c8",
       "versions": [
+        {
+          "version": "0.19",
+          "path": "archive/autox_ssh/autox_ssh_v0.19.zip",
+          "sha256": "73570f244cdf241c048e44a680c7794f13719ea8e56ede46843d28ccd86230c8",
+          "released_at": "2026-12-07T14:29:22.363Z",
+          "notes": ""
+        },
         {
           "version": "0.18",
           "path": "archive/autox_ssh/autox_ssh_v0.18.zip",
