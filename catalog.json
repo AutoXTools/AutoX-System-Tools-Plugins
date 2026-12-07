@@ -1,7 +1,22 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796678893,
-  "packages": [],
+  "updated_epoch": 1796680648,
+  "packages": [
+    {
+      "id": "disclaimer",
+      "title": "Remove Disclaimer",
+      "subtitle": "Improved bootup experience",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.23",
+      "size": 21399,
+      "md5": "bb67354de5007a8d82e866bb47326d5e",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_disclaimer.zip",
+      "target": "autox_disclaimer.sh",
+      "status": "AVAILABLE"
+    }
+  ],
   "updated_at": "2026-12-07T21:28:13.586Z"
 }
