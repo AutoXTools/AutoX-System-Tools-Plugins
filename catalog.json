@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796678682,
+  "updated_epoch": 1796678887,
   "packages": [
     {
       "id": "ssh",
@@ -10,13 +10,13 @@
       "author": "AutoX",
       "category": "access",
       "version": "0.21",
-      "size": 30508,
-      "md5": "a470cf48740ab321d7ebb5b45287f0a3",
+      "size": 30665,
+      "md5": "6bc96e48a84fbeb2dd4500321ab39387",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_ssh.zip",
       "target": "autox_ssh.sh",
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-07T18:40:49.553Z"
+  "updated_at": "2026-12-07T21:28:07.860Z"
 }
