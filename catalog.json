@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-07T17:55:42.525Z",
-  "updated_epoch": 1796666142,
+  "updated_at": "2026-12-07T18:40:49.553Z",
+  "updated_epoch": 1796668849,
   "packages": [
     {
       "id": "ssh",
@@ -141,19 +141,26 @@
     {
       "id": "aha",
       "title": "Remove Aha",
-      "subtitle": "Improved bootup experience",
+      "subtitle": "Discontinued service",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.17",
-      "size": 23353,
-      "md5": "29e5e96cbd9469add4e0676f4009d025",
+      "version": "0.19",
+      "size": 23341,
+      "md5": "7bf2a64d66f9c48b155d793b0c8573a2",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_aha.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_aha.sh",
       "status": "AVAILABLE",
       "download_path": "autox_aha.zip",
-      "sha256": "079a078368f8af36eda244f7914f63cc4f4219f0ecc65cfa5d7657f9e79b634e",
+      "sha256": "840898561caa6e46e782ce8f558441bae11fc6512ee75e8c40ee121edc0886dc",
       "versions": [
+        {
+          "version": "0.19",
+          "path": "archive/autox_aha/autox_aha_v0.19.zip",
+          "sha256": "840898561caa6e46e782ce8f558441bae11fc6512ee75e8c40ee121edc0886dc",
+          "released_at": "2026-12-07T18:40:49.553Z",
+          "notes": ""
+        },
         {
           "version": "0.17",
           "path": "archive/autox_aha/autox_aha_v0.17.zip",
