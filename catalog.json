@@ -1,22 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796668822,
-  "packages": [
-    {
-      "id": "aha",
-      "title": "Remove Aha",
-      "subtitle": "Discontinued service",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.19",
-      "size": 23215,
-      "md5": "eea7db22cb07a26620e7c9e3b31ca36c",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_aha.zip",
-      "target": "autox_aha.sh",
-      "status": "AVAILABLE"
-    }
-  ],
-  "updated_at": "2026-12-07T18:37:02.267Z"
+  "updated_epoch": 1796668849,
+  "packages": [],
+  "updated_at": "2026-12-07T18:40:49.553Z"
 }
