@@ -1,7 +1,22 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796757215,
-  "packages": [],
+  "updated_epoch": 1796757292,
+  "packages": [
+    {
+      "id": "btquiet",
+      "title": "Wi-Fi Stability",
+      "subtitle": "Improved Wi-Fi stability.",
+      "author": "AutoX",
+      "category": "core",
+      "version": "0.13",
+      "size": 28859,
+      "md5": "834a178f5af46ca4b8f78d4ad70c66d2",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_btquiet.zip",
+      "target": "autox_btquiet.sh",
+      "status": "AVAILABLE"
+    }
+  ],
   "updated_at": "2026-12-08T19:13:35.175Z"
 }
