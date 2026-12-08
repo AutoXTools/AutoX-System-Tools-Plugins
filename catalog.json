@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-08T23:46:30.955Z",
-  "updated_epoch": 1796773590,
+  "updated_at": "2026-12-08T23:51:09.201Z",
+  "updated_epoch": 1796773869,
   "packages": [
     {
       "id": "ssh",
@@ -287,38 +287,6 @@
           "path": "archive/autox_dvdcdtv/autox_dvdcdtv_v0.12.zip",
           "sha256": "05a6150b45243c45a10c90c023ff0379cc315ade05ba0f1081a4add9fc0dbafd",
           "released_at": "2026-12-01T17:20:35.882Z",
-          "notes": ""
-        }
-      ]
-    },
-    {
-      "id": "drive",
-      "title": "Drive Tools",
-      "subtitle": "Internal storage, SD and USB telemetry",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.13",
-      "size": 49821,
-      "md5": "673f5645fd84f5158ff8ff966ec0031c",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "plugins/autox_drive.sh",
-      "target": "/tmp/mnt/data_persist/autox/plugins/autox_drive.sh",
-      "status": "AVAILABLE",
-      "download_path": "autox_drive.zip",
-      "sha256": "eb062cf7565f36ebeb06c9bcc5908163d7bf4440012d3ffef57d8ea0998f914a",
-      "versions": [
-        {
-          "version": "0.13",
-          "path": "archive/autox_drive/autox_drive_v0.13.zip",
-          "sha256": "eb062cf7565f36ebeb06c9bcc5908163d7bf4440012d3ffef57d8ea0998f914a",
-          "released_at": "2026-12-04T20:29:41.552Z",
-          "notes": ""
-        },
-        {
-          "version": "0.12",
-          "path": "archive/autox_drive/autox_drive_v0.12.zip",
-          "sha256": "df454c523157f21543518fd396599ba0959e4415e7ec59883f05b840b9fa2731",
-          "released_at": "2026-12-04T14:51:04.450Z",
           "notes": ""
         }
       ]
