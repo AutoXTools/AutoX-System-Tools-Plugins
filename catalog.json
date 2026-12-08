@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796761491,
+  "updated_epoch": 1796761513,
   "packages": [
     {
       "id": "ota_handler",
@@ -17,6 +17,5 @@
       "target": "autox_ota_handler.sh",
       "status": "AVAILABLE"
     }
-  ],
-  "updated_at": "2026-12-08T20:24:51.795Z"
+  ]
 }
