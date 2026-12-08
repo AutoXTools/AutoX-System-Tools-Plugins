@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796744677,
+  "updated_epoch": 1796746283,
   "packages": [
     {
       "id": "recovery",
@@ -10,13 +10,13 @@
       "author": "AutoX",
       "category": "core",
       "version": "0.14",
-      "size": 45426,
-      "md5": "1b2b1bb47683405bfcfaf78aece3cd12",
+      "size": 45583,
+      "md5": "4d7594e35df51cadfeaa23609486e2e1",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_recovery.zip",
       "target": "autox_recovery.sh",
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-08T15:41:27.995Z"
+  "updated_at": "2026-12-08T16:11:23.293Z"
 }
