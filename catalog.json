@@ -1,22 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796763771,
-  "packages": [
-    {
-      "id": "ota_handler",
-      "title": "OTA Tools",
-      "subtitle": "Plugin Handler (WiFi/HS/USB)",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.21",
-      "size": 53855,
-      "md5": "b461dacaa50d66fbc78d2d7904b66c1c",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_ota_handler.zip",
-      "target": "autox_ota_handler.sh",
-      "status": "AVAILABLE"
-    }
-  ],
-  "updated_at": "2026-12-08T21:02:51.665Z"
+  "updated_epoch": 1796763774,
+  "packages": [],
+  "updated_at": "2026-12-08T21:02:54.261Z"
 }
