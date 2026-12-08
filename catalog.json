@@ -1,21 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796761513,
-  "packages": [
-    {
-      "id": "ota_handler",
-      "title": "OTA Tools",
-      "subtitle": "Network repository & remote plugin manager",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.16",
-      "size": 53634,
-      "md5": "a769edaf362c43ea05e6f8efbb510ede",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_ota_handler.zip",
-      "target": "autox_ota_handler.sh",
-      "status": "AVAILABLE"
-    }
-  ]
+  "updated_epoch": 1796761602,
+  "packages": [],
+  "updated_at": "2026-12-08T20:26:42.277Z"
 }
