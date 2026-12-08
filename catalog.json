@@ -1,7 +1,22 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796758999,
-  "packages": [],
+  "updated_epoch": 1796760664,
+  "packages": [
+    {
+      "id": "_id",
+      "title": "OTA Tools",
+      "subtitle": "Plugin Manager Wi-FI/HS/USB",
+      "author": "AutoX",
+      "category": "core",
+      "version": "0.16",
+      "size": 53616,
+      "md5": "1cbfd7c06fe9ff495b706b96fafe9e12",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox__id.zip",
+      "target": "autox__id.sh",
+      "status": "AVAILABLE"
+    }
+  ],
   "updated_at": "2026-12-08T19:43:19.769Z"
 }
