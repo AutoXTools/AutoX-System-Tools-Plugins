@@ -1,22 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796753175,
-  "packages": [
-    {
-      "id": "wifi",
-      "title": "Enable Wi-Fi",
-      "subtitle": "Config in OTA Tools",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.23",
-      "size": 56997,
-      "md5": "2ac016be7e81d2ae3a83a8cf95083cf9",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_wifi.zip",
-      "target": "autox_wifi.sh",
-      "status": "AVAILABLE"
-    }
-  ],
-  "updated_at": "2026-12-08T16:26:01.789Z"
+  "updated_epoch": 1796755101,
+  "packages": [],
+  "updated_at": "2026-12-08T18:38:21.455Z"
 }
