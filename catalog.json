@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796763034,
+  "updated_epoch": 1796763771,
   "packages": [
     {
       "id": "ota_handler",
@@ -10,13 +10,13 @@
       "author": "AutoX",
       "category": "core",
       "version": "0.21",
-      "size": 53698,
-      "md5": "beb15878714d204818c8fab951562993",
+      "size": 53855,
+      "md5": "b461dacaa50d66fbc78d2d7904b66c1c",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_ota_handler.zip",
       "target": "autox_ota_handler.sh",
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-08T20:49:09.196Z"
+  "updated_at": "2026-12-08T21:02:51.665Z"
 }
