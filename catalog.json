@@ -1,22 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796835203,
-  "packages": [
-    {
-      "id": "pandora",
-      "title": "Disable Pandora",
-      "subtitle": "Disables Pandora service",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.11",
-      "size": 24132,
-      "md5": "7e66f5066ce9da32dd6b1869902a9bfc",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_pandora.zip",
-      "target": "autox_pandora.sh",
-      "status": "AVAILABLE"
-    }
-  ],
-  "updated_at": "2026-12-09T16:53:23.289Z"
+  "updated_epoch": 1796835370,
+  "packages": [],
+  "updated_at": "2026-12-09T16:56:10.560Z"
 }
