@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-09T00:04:14.760Z",
-  "updated_epoch": 1796774654,
+  "updated_at": "2026-12-09T15:46:47.964Z",
+  "updated_epoch": 1796831207,
   "packages": [
     {
       "id": "ssh",
@@ -133,20 +133,27 @@
     },
     {
       "id": "nolog",
-      "title": "Disable Logging Service",
-      "subtitle": "Improved system bootup experience",
+      "title": "Reduce Logging",
+      "subtitle": "Reduces logging, keeps errors",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.13",
-      "size": 20705,
-      "md5": "976cfc30bc53e36b955ac4c07e4331eb",
+      "version": "0.14",
+      "size": 23711,
+      "md5": "b99c024c86b92396e35a6be0841a4bc8",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_nolog.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_nolog.sh",
       "status": "AVAILABLE",
       "download_path": "autox_nolog.zip",
-      "sha256": "1f5b9bb442af99acdda9d30e3be92dba016264f808b0d97f914bac80de5551ae",
+      "sha256": "f9249c6a4855b4588da09980e28ccc38d68ec320f0888fc7564d7113b4d9d51b",
       "versions": [
+        {
+          "version": "0.14",
+          "path": "archive/autox_nolog/autox_nolog_v0.14.zip",
+          "sha256": "f9249c6a4855b4588da09980e28ccc38d68ec320f0888fc7564d7113b4d9d51b",
+          "released_at": "2026-12-09T15:46:47.964Z",
+          "notes": ""
+        },
         {
           "version": "0.13",
           "path": "archive/autox_nolog/autox_nolog_v0.13.zip",
