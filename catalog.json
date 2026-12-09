@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-09T16:20:33.377Z",
-  "updated_epoch": 1796833233,
+  "updated_at": "2026-12-09T16:30:15.903Z",
+  "updated_epoch": 1796833815,
   "packages": [
     {
       "id": "ssh",
@@ -301,31 +301,6 @@
           "path": "archive/autox_dvdcdtv/autox_dvdcdtv_v0.12.zip",
           "sha256": "05a6150b45243c45a10c90c023ff0379cc315ade05ba0f1081a4add9fc0dbafd",
           "released_at": "2026-12-01T17:20:35.882Z",
-          "notes": ""
-        }
-      ]
-    },
-    {
-      "id": "touchscreen",
-      "title": "Touchscreen Unlock",
-      "subtitle": "Touchscreen use while driving",
-      "author": "AutoX",
-      "category": "access",
-      "version": "0.14",
-      "size": 19952,
-      "md5": "46298dbdc03cd25e9becf1e8b5068e2c",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "plugins/autox_touchscreen.sh",
-      "target": "/tmp/mnt/data_persist/autox/plugins/autox_touchscreen.sh",
-      "status": "AVAILABLE",
-      "download_path": "autox_touchscreen.zip",
-      "sha256": "cb790b342b2b03df1050e77022c655c12b28855adfd074e906396dab3bd23b7f",
-      "versions": [
-        {
-          "version": "0.14",
-          "path": "archive/autox_touchscreen/autox_touchscreen_v0.14.zip",
-          "sha256": "cb790b342b2b03df1050e77022c655c12b28855adfd074e906396dab3bd23b7f",
-          "released_at": "2026-12-05T19:22:39.183Z",
           "notes": ""
         }
       ]
