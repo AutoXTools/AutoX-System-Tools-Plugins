@@ -1,22 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796835200,
+  "updated_epoch": 1796835203,
   "packages": [
-    {
-      "id": "touchscreen",
-      "title": "Touchscreen Access",
-      "subtitle": "Touchscreen use while driving",
-      "author": "AutoX",
-      "category": "access",
-      "version": "0.13",
-      "size": 21845,
-      "md5": "2b08dc82baadb711d1782f3eefd57af0",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_touchscreen.zip",
-      "target": "autox_touchscreen.sh",
-      "status": "AVAILABLE"
-    },
     {
       "id": "pandora",
       "title": "Disable Pandora",
@@ -32,5 +18,5 @@
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-09T16:53:20.686Z"
+  "updated_at": "2026-12-09T16:53:23.289Z"
 }
