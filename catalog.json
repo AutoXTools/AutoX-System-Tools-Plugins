@@ -1,22 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796831204,
-  "packages": [
-    {
-      "id": "nolog",
-      "title": "Reduce Logging",
-      "subtitle": "Reduces logging, keeps errors",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.14",
-      "size": 23742,
-      "md5": "79eb4f7d763b5264db0f9c3774926b07",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_nolog.zip",
-      "target": "autox_nolog.sh",
-      "status": "AVAILABLE"
-    }
-  ],
-  "updated_at": "2026-12-09T15:46:44.292Z"
+  "updated_epoch": 1796831207,
+  "packages": [],
+  "updated_at": "2026-12-09T15:46:47.964Z"
 }
