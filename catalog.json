@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796836675,
+  "updated_epoch": 1796842270,
   "packages": [
     {
       "id": "pandora",
@@ -10,13 +10,13 @@
       "author": "AutoX",
       "category": "trim",
       "version": "0.15",
-      "size": 24148,
-      "md5": "9dcbf851d77242db87168844d73fab0a",
+      "size": 24305,
+      "md5": "7c9a4cddc0cca2cfd63bd5abb833b8dc",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_pandora.zip",
       "target": "autox_pandora.sh",
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-09T17:17:26.423Z"
+  "updated_at": "2026-12-09T18:51:10.165Z"
 }
