@@ -1,7 +1,22 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796833233,
-  "packages": [],
+  "updated_epoch": 1796834003,
+  "packages": [
+    {
+      "id": "touchscreen",
+      "title": "Touchscreen Access",
+      "subtitle": "Touchscreen use while driving",
+      "author": "AutoX",
+      "category": "access",
+      "version": "0.13",
+      "size": 21688,
+      "md5": "09a79fb8fda9721dd15464264eda8bb0",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_touchscreen.zip",
+      "target": "autox_touchscreen.sh",
+      "status": "AVAILABLE"
+    }
+  ],
   "updated_at": "2026-12-09T16:20:33.377Z"
 }
