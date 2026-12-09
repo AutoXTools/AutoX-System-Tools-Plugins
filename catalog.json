@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796774122,
+  "updated_epoch": 1796774651,
   "packages": [
     {
       "id": "drive",
@@ -10,13 +10,13 @@
       "author": "AutoX",
       "category": "core",
       "version": "0.15",
-      "size": 47291,
-      "md5": "a6685d15645aea0e85a9b689ffc87326",
+      "size": 47448,
+      "md5": "a784a061bfbb65f81c51764cab4dea22",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_drive.zip",
       "target": "autox_drive.sh",
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-08T23:46:30.955Z"
+  "updated_at": "2026-12-09T00:04:11.826Z"
 }
