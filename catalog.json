@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-10T00:15:50.804Z",
-  "updated_epoch": 1796861750,
+  "updated_at": "2026-12-10T23:38:54.720Z",
+  "updated_epoch": 1796945934,
   "packages": [
     {
       "id": "ssh",
@@ -311,16 +311,23 @@
       "subtitle": "Recovery and bootloop prevention",
       "author": "AutoX",
       "category": "core",
-      "version": "0.15",
-      "size": 46850,
-      "md5": "3456c4f3e1dca499971eda9ddbc424ff",
+      "version": "0.17",
+      "size": 48424,
+      "md5": "53abe2ec9f2fec265aba46589e751c49",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_recovery.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_recovery.sh",
       "status": "AVAILABLE",
       "download_path": "autox_recovery.zip",
-      "sha256": "491bfb1a76b2d2f86eff2eb6573d3fc2ba49ba583ebcbb41f82cb61529e59b5e",
+      "sha256": "5c2cd976959a7867500a64b1103f57c9c22fcf860f3812b0685fb0e4ad9a2885",
       "versions": [
+        {
+          "version": "0.17",
+          "path": "archive/autox_recovery/autox_recovery_v0.17.zip",
+          "sha256": "5c2cd976959a7867500a64b1103f57c9c22fcf860f3812b0685fb0e4ad9a2885",
+          "released_at": "2026-12-10T23:38:54.720Z",
+          "notes": ""
+        },
         {
           "version": "0.15",
           "path": "archive/autox_recovery/autox_recovery_v0.15.zip",
