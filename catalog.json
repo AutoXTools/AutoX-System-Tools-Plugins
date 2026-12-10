@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796937701,
+  "updated_epoch": 1796942284,
   "packages": [
     {
       "id": "dvdcdtv",
@@ -34,12 +34,12 @@
     {
       "id": "disclaimer",
       "title": "Remove Disclaimer",
-      "subtitle": "Remove the startup Disclaimer",
+      "subtitle": "Improved bootup experience",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.24",
-      "size": 29432,
-      "md5": "619c4f264a0934ddf4bd58955e043fea",
+      "version": "0.25",
+      "size": 29562,
+      "md5": "af234c02694c8311723563dae9b04bbf",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_disclaimer.zip",
       "target": "autox_disclaimer.sh",
