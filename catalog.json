@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797013877,
+  "updated_epoch": 1797015779,
   "packages": [
     {
       "id": "hdtraffic",
@@ -10,13 +10,13 @@
       "author": "AutoX",
       "category": "trim",
       "version": "0.13",
-      "size": 28231,
-      "md5": "761601face11429db8d8f5ac7068c255",
+      "size": 28388,
+      "md5": "6c9a01f01967b126d9822c65f301a5af",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_hdtraffic.zip",
       "target": "autox_hdtraffic.sh",
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-11T17:17:34.063Z"
+  "updated_at": "2026-12-11T19:02:59.867Z"
 }
