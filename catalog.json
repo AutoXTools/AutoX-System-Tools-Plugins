@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796951626,
+  "updated_epoch": 1796955951,
   "packages": [
     {
       "id": "disclaimer",
@@ -10,13 +10,13 @@
       "author": "AutoX",
       "category": "trim",
       "version": "0.28",
-      "size": 35922,
-      "md5": "c171a77a769dafe3d46569bd74404f26",
+      "size": 36079,
+      "md5": "725642944b8c47e7c7d0c668c768b300",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_disclaimer.zip",
       "target": "autox_disclaimer.sh",
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-11T00:21:03.324Z"
+  "updated_at": "2026-12-11T02:25:51.163Z"
 }
