@@ -1,7 +1,22 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1796948463,
-  "packages": [],
+  "updated_epoch": 1796951626,
+  "packages": [
+    {
+      "id": "disclaimer",
+      "title": "Remove Disclaimer",
+      "subtitle": "Remove boot disclaimer",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.28",
+      "size": 35922,
+      "md5": "c171a77a769dafe3d46569bd74404f26",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_disclaimer.zip",
+      "target": "autox_disclaimer.sh",
+      "status": "AVAILABLE"
+    }
+  ],
   "updated_at": "2026-12-11T00:21:03.324Z"
 }
