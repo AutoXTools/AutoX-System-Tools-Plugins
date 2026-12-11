@@ -1,7 +1,22 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797022720,
-  "packages": [],
+  "updated_epoch": 1797022759,
+  "packages": [
+    {
+      "id": "acp",
+      "title": "Disable Apple CarPlay",
+      "subtitle": "Disable Apple CarPlay App",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.12",
+      "size": 27789,
+      "md5": "75b3e0d96f02ca5da6c607c467def9f3",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_acp.zip",
+      "target": "autox_acp.sh",
+      "status": "AVAILABLE"
+    }
+  ],
   "updated_at": "2026-12-11T20:58:40.874Z"
 }
