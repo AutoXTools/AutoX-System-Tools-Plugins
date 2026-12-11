@@ -1,17 +1,17 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797009539,
+  "updated_epoch": 1797013877,
   "packages": [
     {
       "id": "hdtraffic",
-      "title": "Disable HD Traffic Map",
+      "title": "Disable HD Traffic App",
       "subtitle": "Disables HD Radio Traffic Map App",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.12",
-      "size": 43085,
-      "md5": "3917de932b4a70fa48f53f58c1dfe879",
+      "version": "0.13",
+      "size": 28231,
+      "md5": "761601face11429db8d8f5ac7068c255",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_hdtraffic.zip",
       "target": "autox_hdtraffic.sh",
