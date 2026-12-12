@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797041338,
+  "updated_epoch": 1797108886,
   "packages": [
     {
       "id": "acp",
@@ -29,6 +29,20 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_zoom.zip",
       "target": "autox_zoom.sh",
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "disclaimer",
+      "title": "Remove Disclaimer",
+      "subtitle": "No more disclaimer at boot",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.29",
+      "size": 36447,
+      "md5": "719c7a4bafe97ecc4e649ed5a9fed3b2",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_disclaimer.zip",
+      "target": "autox_disclaimer.sh",
       "status": "AVAILABLE"
     }
   ],
