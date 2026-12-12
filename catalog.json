@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797041198,
+  "updated_epoch": 1797041338,
   "packages": [
     {
       "id": "acp",
@@ -20,12 +20,12 @@
     {
       "id": "zoom",
       "title": "Zoom Zoom",
-      "subtitle": "Infotainment faster boot",
+      "subtitle": "Faster boot 3-5sec",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.11",
-      "size": 393906,
-      "md5": "de0ffdd97e75596013d8f8b5718dd4ed",
+      "version": "0.12",
+      "size": 393894,
+      "md5": "8676d61ab3e44aa0d45e167a417b0cf3",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_zoom.zip",
       "target": "autox_zoom.sh",
