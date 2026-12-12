@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797033612,
+  "updated_epoch": 1797033615,
   "packages": [
     {
       "id": "acp",
@@ -16,21 +16,7 @@
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_acp.zip",
       "target": "autox_acp.sh",
       "status": "AVAILABLE"
-    },
-    {
-      "id": "console",
-      "title": "Console",
-      "subtitle": "Service log viewer",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.13",
-      "size": 30264,
-      "md5": "1ccb1e2a9300fff9401be8e604781e0e",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_console.zip",
-      "target": "autox_console.sh",
-      "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-12T00:00:12.276Z"
+  "updated_at": "2026-12-12T00:00:15.029Z"
 }
