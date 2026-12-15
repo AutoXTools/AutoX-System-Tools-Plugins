@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797295547,
+  "updated_epoch": 1797295565,
   "packages": [
     {
       "id": "acp",
@@ -30,21 +30,7 @@
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_zoom.zip",
       "target": "autox_zoom.sh",
       "status": "AVAILABLE"
-    },
-    {
-      "id": "camwarn",
-      "title": "Hide Camera Warning",
-      "subtitle": "Hide reverse camera text",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.14",
-      "size": 17982,
-      "md5": "f920405f3a7ea5d7964d699d3af365de",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_camwarn.zip",
-      "target": "autox_camwarn.sh",
-      "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-14T21:48:02.604Z"
+  "updated_at": "2026-12-15T00:46:05.860Z"
 }
