@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797370629,
+  "updated_epoch": 1797377310,
   "packages": [
     {
       "id": "acp",
@@ -52,13 +52,13 @@
       "author": "AutoX",
       "category": "trim",
       "version": "0.19",
-      "size": 45814,
-      "md5": "c539f498a28048fb9a8cbe6f20a707a2",
+      "size": 45971,
+      "md5": "084e1f6c16fbccd905d07dfa2ffb1baf",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_dvdcdtv.zip",
       "target": "autox_dvdcdtv.sh",
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-15T21:35:54.329Z"
+  "updated_at": "2026-12-15T23:28:30.395Z"
 }
