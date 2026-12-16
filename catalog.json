@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797381496,
+  "updated_epoch": 1797383182,
   "packages": [
     {
       "id": "acp",
@@ -38,13 +38,13 @@
       "author": "AutoX",
       "category": "trim",
       "version": "0.15",
-      "size": 17982,
-      "md5": "f767b27fcb2eb4b4eab608a2026be3b8",
+      "size": 18139,
+      "md5": "c565faf0d16284043c41f3bbd5fb3843",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_camwarn.zip",
       "target": "autox_camwarn.sh",
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-16T00:38:16.825Z"
+  "updated_at": "2026-12-16T01:06:22.611Z"
 }
