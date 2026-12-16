@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-16T00:38:16.825Z",
-  "updated_epoch": 1797381496,
+  "updated_at": "2026-12-16T01:06:27.508Z",
+  "updated_epoch": 1797383187,
   "packages": [
     {
       "id": "ssh",
@@ -611,6 +611,31 @@
           "path": "archive/autox_fontdiet/autox_fontdiet_v0.14.zip",
           "sha256": "24c5a494f8c6f64ac93f8f17b9504edaa5674a92bd31cfe5e8b2be63fa149370",
           "released_at": "2026-12-16T00:38:16.825Z",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "camwarn",
+      "title": "Hide Camera Warning",
+      "subtitle": "Hide reverse camera text",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.15",
+      "size": 18108,
+      "md5": "6cd5c4c8c38a78f09fc7987c20cd6b4b",
+      "min_cmu_fw": "70.00.100",
+      "script_url": "plugins/autox_camwarn.sh",
+      "target": "/tmp/mnt/data_persist/autox/plugins/autox_camwarn.sh",
+      "status": "AVAILABLE",
+      "download_path": "autox_camwarn.zip",
+      "sha256": "49501ccafd3c6ccfd20ef47c4132ff134eace45e1efeaea78a00206394a773d0",
+      "versions": [
+        {
+          "version": "0.15",
+          "path": "archive/autox_camwarn/autox_camwarn_v0.15.zip",
+          "sha256": "49501ccafd3c6ccfd20ef47c4132ff134eace45e1efeaea78a00206394a773d0",
+          "released_at": "2026-12-16T01:06:27.508Z",
           "notes": ""
         }
       ]
