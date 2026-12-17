@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797383187,
+  "updated_epoch": 1797465679,
   "packages": [
     {
       "id": "acp",
@@ -29,6 +29,20 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_zoom.zip",
       "target": "autox_zoom.sh",
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "recovery",
+      "title": "Recovery Tools",
+      "subtitle": "Recovery and bootloop prevention",
+      "author": "AutoX",
+      "category": "core",
+      "version": "0.19",
+      "size": 386497,
+      "md5": "893a5ca9e01a5300c297b8a6f06de514",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_recovery.zip",
+      "target": "autox_recovery.sh",
       "status": "AVAILABLE"
     }
   ],
