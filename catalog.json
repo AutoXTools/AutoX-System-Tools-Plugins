@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797556521,
+  "updated_epoch": 1797556697,
   "packages": [
     {
       "id": "acp",
@@ -52,13 +52,13 @@
       "author": "AutoX",
       "category": "trim",
       "version": "0.18",
-      "size": 24970,
-      "md5": "c5fe4c7dc315c37d4f6c3359284a82dc",
+      "size": 25127,
+      "md5": "8ca1707b2fb7521b65fef9b9c97d8418",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_stitcher.zip",
       "target": "autox_stitcher.sh",
       "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-17T00:39:28.042Z"
+  "updated_at": "2026-12-18T01:18:17.431Z"
 }
