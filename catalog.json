@@ -1,7 +1,7 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797620591,
+  "updated_epoch": 1797620620,
   "packages": [
     {
       "id": "acp",
@@ -44,21 +44,7 @@
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_wifi.zip",
       "target": "autox_wifi.sh",
       "status": "AVAILABLE"
-    },
-    {
-      "id": "console",
-      "title": "Console",
-      "subtitle": "Service log viewer",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.14",
-      "size": 30380,
-      "md5": "b872af2ebd6c080fa60f33db8b102e79",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_console.zip",
-      "target": "autox_console.sh",
-      "status": "AVAILABLE"
     }
   ],
-  "updated_at": "2026-12-18T01:27:37.578Z"
+  "updated_at": "2026-12-18T19:03:40.659Z"
 }
