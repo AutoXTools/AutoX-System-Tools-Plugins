@@ -2,7 +2,7 @@
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
   "updated_at": "2026-12-18T23:28:14.885Z",
-  "updated_epoch": 1797636568,
+  "updated_epoch": 1797636593,
   "packages": [
     {
       "id": "zoom",
@@ -66,6 +66,22 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_camwarn.zip",
       "target": "autox_camwarn.sh",
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "disclaimer",
+      "title": "Remove Disclaimer",
+      "subtitle": "No more disclaimer at boot",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.31",
+      "size": 36436,
+      "md5": "3cd5affc614bd3539483c3235e2de014",
+      "sha256": "5ad75ce5fcae8a7d7721540f9deb4629b9e0b6a8998402e97412674c751c0c6a",
+      "download_path": "autox_disclaimer.zip",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_disclaimer.zip",
+      "target": "autox_disclaimer.sh",
       "status": "AVAILABLE"
     }
   ]
