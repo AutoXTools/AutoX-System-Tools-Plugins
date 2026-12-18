@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-18T23:20:47.442Z",
-  "updated_epoch": 1797636065,
+  "updated_at": "2026-12-18T23:26:35.808Z",
+  "updated_epoch": 1797636395,
   "packages": [
     {
       "id": "zoom",
@@ -21,6 +21,22 @@
       "sha256": "202f7039187dee802d60f3d9a4bb77b42b6b8962937798533b119ec14a90aedb"
     },
     {
+      "id": "btquiet",
+      "title": "Wi-Fi Stability",
+      "subtitle": "Improved Wi-Fi stability.",
+      "author": "AutoX",
+      "category": "core",
+      "version": "0.18",
+      "size": 31036,
+      "md5": "2019004adc931f57d8a10cccd7b89728",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_btquiet.zip",
+      "target": "autox_btquiet.sh",
+      "status": "AVAILABLE",
+      "download_path": "autox_btquiet.zip",
+      "sha256": "779e473b38af461888ef9abed768c95fef100f94383b51641288d30b6e60aa8e"
+    },
+    {
       "id": "acp",
       "title": "Disable Apple CarPlay",
       "subtitle": "Disable Apple CarPlay App",
@@ -35,22 +51,6 @@
       "status": "AVAILABLE",
       "download_path": "autox_acp.zip",
       "sha256": "abaaa93feac9467354a7bab39f4efa1a523dbda9072aa7c8e441c6afaa7279f0"
-    },
-    {
-      "id": "btquiet",
-      "title": "Wi-Fi Stability",
-      "subtitle": "Improved Wi-Fi stability.",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.17",
-      "size": 31036,
-      "md5": "9da12eb5fb4cb03a35cca848a59a4c80",
-      "sha256": "550399170c8336277c1967dfe5aafb9449edd276405db95aa27aee36a5808690",
-      "download_path": "autox_btquiet.zip",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_btquiet.zip",
-      "target": "autox_btquiet.sh",
-      "status": "AVAILABLE"
     }
   ]
 }
