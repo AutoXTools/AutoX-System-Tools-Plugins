@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-18T01:27:37.578Z",
-  "updated_epoch": 1797557257,
+  "updated_at": "2026-12-18T19:03:40.659Z",
+  "updated_epoch": 1797620620,
   "packages": [
     {
       "id": "ssh",
@@ -453,16 +453,23 @@
       "subtitle": "Service log viewer",
       "author": "AutoX",
       "category": "core",
-      "version": "0.13",
-      "size": 30233,
-      "md5": "52644dfebfab60ca5efb5a9a149a2f5f",
+      "version": "0.14",
+      "size": 30506,
+      "md5": "359b2a9f268dd1931bf2e94d043999c1",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_console.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_console.sh",
       "status": "AVAILABLE",
       "download_path": "autox_console.zip",
-      "sha256": "bc3e490ac67e8bfa3c8065117759c3e2502cca71287a5baa096dbf141d516b7a",
+      "sha256": "3faf49e98d83d26d5a3ba192a9c175a50eb982adf3595326c4347d7df68d9a1d",
       "versions": [
+        {
+          "version": "0.14",
+          "path": "archive/autox_console/autox_console_v0.14.zip",
+          "sha256": "3faf49e98d83d26d5a3ba192a9c175a50eb982adf3595326c4347d7df68d9a1d",
+          "released_at": "2026-12-18T19:03:40.659Z",
+          "notes": ""
+        },
         {
           "version": "0.13",
           "path": "archive/autox_console/autox_console_v0.13.zip",
