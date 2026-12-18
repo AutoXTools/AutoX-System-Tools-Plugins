@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-18T23:26:35.808Z",
-  "updated_epoch": 1797636395,
+  "updated_at": "2026-12-18T23:28:14.885Z",
+  "updated_epoch": 1797636494,
   "packages": [
     {
       "id": "zoom",
@@ -19,22 +19,6 @@
       "status": "AVAILABLE",
       "download_path": "autox_zoom.zip",
       "sha256": "202f7039187dee802d60f3d9a4bb77b42b6b8962937798533b119ec14a90aedb"
-    },
-    {
-      "id": "btquiet",
-      "title": "Wi-Fi Stability",
-      "subtitle": "Improved Wi-Fi stability.",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.18",
-      "size": 31036,
-      "md5": "2019004adc931f57d8a10cccd7b89728",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_btquiet.zip",
-      "target": "autox_btquiet.sh",
-      "status": "AVAILABLE",
-      "download_path": "autox_btquiet.zip",
-      "sha256": "779e473b38af461888ef9abed768c95fef100f94383b51641288d30b6e60aa8e"
     },
     {
       "id": "acp",
