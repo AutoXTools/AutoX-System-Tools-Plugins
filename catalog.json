@@ -2,7 +2,7 @@
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
   "updated_at": "2026-12-18T23:28:14.885Z",
-  "updated_epoch": 1797636593,
+  "updated_epoch": 1797636836,
   "packages": [
     {
       "id": "zoom",
@@ -82,6 +82,22 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_disclaimer.zip",
       "target": "autox_disclaimer.sh",
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "ota_handler",
+      "title": "OTA Tools",
+      "subtitle": "Plugin Handler (WiFi/HS/USB)",
+      "author": "AutoX",
+      "category": "core",
+      "version": "0.23",
+      "size": 53708,
+      "md5": "1f5544ce3a85c11ea1953e6f2803106a",
+      "sha256": "59679a993f73f2888f5e1e3eeba173f9ee4280c4e67b1c70c60f073344d8a077",
+      "download_path": "autox_ota_handler.zip",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_ota_handler.zip",
+      "target": "autox_ota_handler.sh",
       "status": "AVAILABLE"
     }
   ]
