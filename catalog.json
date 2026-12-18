@@ -1,22 +1,9 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_epoch": 1797633178,
+  "updated_at": "2026-12-18T23:17:40.196Z",
+  "updated_epoch": 1797635860,
   "packages": [
-    {
-      "id": "acp",
-      "title": "Disable Apple CarPlay",
-      "subtitle": "Disable Apple CarPlay App",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.12",
-      "size": 27789,
-      "md5": "75b3e0d96f02ca5da6c607c467def9f3",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_acp.zip",
-      "target": "autox_acp.sh",
-      "status": "AVAILABLE"
-    },
     {
       "id": "zoom",
       "title": "Zoom Zoom",
@@ -29,7 +16,9 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_zoom.zip",
       "target": "autox_zoom.sh",
-      "status": "AVAILABLE"
+      "status": "AVAILABLE",
+      "download_path": "autox_zoom.zip",
+      "sha256": "202f7039187dee802d60f3d9a4bb77b42b6b8962937798533b119ec14a90aedb"
     },
     {
       "id": "btquiet",
@@ -43,8 +32,25 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_btquiet.zip",
       "target": "autox_btquiet.sh",
-      "status": "AVAILABLE"
+      "status": "AVAILABLE",
+      "download_path": "autox_btquiet.zip",
+      "sha256": "274be397294ce870c2c913a8f559aad45ed12ff00d6f6f4a7b36d25efdcc5ba6"
+    },
+    {
+      "id": "acp",
+      "title": "Disable Apple CarPlay",
+      "subtitle": "Disable Apple CarPlay App",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.12",
+      "size": 27789,
+      "md5": "75b3e0d96f02ca5da6c607c467def9f3",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_acp.zip",
+      "target": "autox_acp.sh",
+      "status": "AVAILABLE",
+      "download_path": "autox_acp.zip",
+      "sha256": "abaaa93feac9467354a7bab39f4efa1a523dbda9072aa7c8e441c6afaa7279f0"
     }
-  ],
-  "updated_at": "2026-12-18T19:39:30.251Z"
+  ]
 }
