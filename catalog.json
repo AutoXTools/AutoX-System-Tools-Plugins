@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-19T02:13:43.875Z",
-  "updated_epoch": 1797646423,
+  "updated_at": "2026-12-19T02:14:16.780Z",
+  "updated_epoch": 1797646456,
   "packages": [
     {
       "id": "disclaimer",
@@ -11,8 +11,8 @@
       "author": "AutoX",
       "category": "trim",
       "version": "0.31",
-      "size": 36436,
-      "md5": "3cd5affc614bd3539483c3235e2de014",
+      "size": 36593,
+      "md5": "36f73e07634de4e8191ccda001b36ae9",
       "sha256": "5ad75ce5fcae8a7d7721540f9deb4629b9e0b6a8998402e97412674c751c0c6a",
       "download_path": "autox_disclaimer.zip",
       "min_cmu_fw": "74.00.324",
