@@ -1,25 +1,9 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-19T02:14:43.253Z",
-  "updated_epoch": 1797646483,
+  "updated_at": "2026-12-19T02:15:07.901Z",
+  "updated_epoch": 1797646507,
   "packages": [
-    {
-      "id": "recovery",
-      "title": "Recovery Tools",
-      "subtitle": "Recovery and bootloop prevention",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.31",
-      "size": 389551,
-      "md5": "62a58af89f6a56a47a510e69d58d5d8f",
-      "sha256": "c703e051a097e52bd5ec91e348703f2abbd7aec07e427d9958eac061ae752f17",
-      "download_path": "autox_recovery.zip",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_recovery.zip",
-      "target": "autox_recovery.sh",
-      "status": "AVAILABLE"
-    },
     {
       "id": "ssh",
       "title": "Enable SSH",
