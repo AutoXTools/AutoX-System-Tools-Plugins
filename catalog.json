@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-19T02:15:42.397Z",
-  "updated_epoch": 1797706020,
+  "updated_at": "2026-12-19T18:48:38.596Z",
+  "updated_epoch": 1797706118,
   "packages": [
     {
       "id": "drive",
@@ -11,8 +11,8 @@
       "author": "AutoX",
       "category": "core",
       "version": "0.16",
-      "size": 47522,
-      "md5": "91f691870d401f7570add186d86cafa6",
+      "size": 47679,
+      "md5": "151d141e0572a5c4b72f10cc74ea596d",
       "sha256": "47ecf65d62157884222508954c91eb7fc0421d7f7344c0dfcf1d4ff6414a7542",
       "download_path": "autox_drive.zip",
       "min_cmu_fw": "74.00.324",
