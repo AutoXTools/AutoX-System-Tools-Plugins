@@ -1,25 +1,9 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-19T18:48:59.542Z",
-  "updated_epoch": 1797706139,
+  "updated_at": "2026-12-19T18:49:16.959Z",
+  "updated_epoch": 1797706156,
   "packages": [
-    {
-      "id": "fontdiet",
-      "title": "Disable Unused Fonts",
-      "subtitle": "Choose to reduce loaded fonts",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.15",
-      "size": 50412,
-      "md5": "f90e66fa8b063bab98a5e6a61026711d",
-      "sha256": "6791bf6d5b41b7a94be9ccfc3b4d3ed4d2a2a29c9269741ee9439f1f09edbc98",
-      "download_path": "autox_fontdiet.zip",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_fontdiet.zip",
-      "target": "autox_fontdiet.sh",
-      "status": "AVAILABLE"
-    },
     {
       "id": "recovery",
       "title": "Recovery Tools",
