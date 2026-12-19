@@ -2,7 +2,7 @@
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
   "updated_at": "2026-12-19T00:56:37.839Z",
-  "updated_epoch": 1797643599,
+  "updated_epoch": 1797644761,
   "packages": [
     {
       "id": "acp",
@@ -90,10 +90,10 @@
       "subtitle": "Recovery and bootloop prevention",
       "author": "AutoX",
       "category": "core",
-      "version": "0.30",
-      "size": 389368,
-      "md5": "74dadb64b08f69dd58cbe0bb097339ca",
-      "sha256": "7b367f987d1ace1e15eda0449cb1bcd3694f8aa224c1d7846482e3b3db0692b4",
+      "version": "0.31",
+      "size": 389551,
+      "md5": "62a58af89f6a56a47a510e69d58d5d8f",
+      "sha256": "c703e051a097e52bd5ec91e348703f2abbd7aec07e427d9958eac061ae752f17",
       "download_path": "autox_recovery.zip",
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_recovery.zip",
