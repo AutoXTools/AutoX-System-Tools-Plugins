@@ -2,7 +2,7 @@
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
   "updated_at": "2026-12-19T00:56:37.839Z",
-  "updated_epoch": 1797642436,
+  "updated_epoch": 1797642467,
   "packages": [
     {
       "id": "acp",
@@ -114,6 +114,22 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_ssh.zip",
       "target": "autox_ssh.sh",
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "zoom",
+      "title": "Zoom Zoom",
+      "subtitle": "Faster boot 3-5sec",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.14",
+      "size": 393883,
+      "md5": "8c3978d82d23fbaab2b5cffb69fe5ff6",
+      "sha256": "9ea8faf629aafd1f6146cf23ca50d824d075be56dfb5dd6b248c3736af89dacc",
+      "download_path": "autox_zoom.zip",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_zoom.zip",
+      "target": "autox_zoom.sh",
       "status": "AVAILABLE"
     }
   ]
