@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-19T18:48:41.355Z",
-  "updated_epoch": 1797706121,
+  "updated_at": "2026-12-19T18:48:59.542Z",
+  "updated_epoch": 1797706139,
   "packages": [
     {
       "id": "ssh",
@@ -261,16 +261,23 @@
       "subtitle": "Choose which to disable",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.19",
-      "size": 45940,
-      "md5": "28032fc763f684fe1cebff6c78a30618",
+      "version": "0.20",
+      "size": 46023,
+      "md5": "82c04998335ba6d51fd7e309be749088",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_dvdcdtv.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_dvdcdtv.sh",
       "status": "AVAILABLE",
       "download_path": "autox_dvdcdtv.zip",
-      "sha256": "818c4a49aa788286becef9d046786d48f14c72278fd8f0a7e0e9ea70fb891b04",
+      "sha256": "8e8c36b62fed8afdd4c16427f7845a25d377c10d29ace6ce94e2da5a30c19b49",
       "versions": [
+        {
+          "version": "0.20",
+          "path": "archive/autox_dvdcdtv/autox_dvdcdtv_v0.20.zip",
+          "sha256": "8e8c36b62fed8afdd4c16427f7845a25d377c10d29ace6ce94e2da5a30c19b49",
+          "released_at": "2026-12-19T18:48:59.542Z",
+          "notes": ""
+        },
         {
           "version": "0.19",
           "path": "archive/autox_dvdcdtv/autox_dvdcdtv_v0.19.zip",
