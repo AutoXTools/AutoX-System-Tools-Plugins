@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-19T18:48:59.542Z",
-  "updated_epoch": 1797706139,
+  "updated_at": "2026-12-19T18:49:16.959Z",
+  "updated_epoch": 1797706156,
   "packages": [
     {
       "id": "ssh",
@@ -694,16 +694,23 @@
       "subtitle": "Choose to reduce loaded fonts",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.14",
-      "size": 50455,
-      "md5": "f1b4bf59fc7503156c165f0803a0d499",
+      "version": "0.15",
+      "size": 50538,
+      "md5": "2d766fec643c3cab7a0e09d59b263d5a",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_fontdiet.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_fontdiet.sh",
       "status": "AVAILABLE",
       "download_path": "autox_fontdiet.zip",
-      "sha256": "24c5a494f8c6f64ac93f8f17b9504edaa5674a92bd31cfe5e8b2be63fa149370",
+      "sha256": "ee548b59aeaa38545098365990428806357f930b3e3f082ed8cbc8632943b1c5",
       "versions": [
+        {
+          "version": "0.15",
+          "path": "archive/autox_fontdiet/autox_fontdiet_v0.15.zip",
+          "sha256": "ee548b59aeaa38545098365990428806357f930b3e3f082ed8cbc8632943b1c5",
+          "released_at": "2026-12-19T18:49:16.959Z",
+          "notes": ""
+        },
         {
           "version": "0.14",
           "path": "archive/autox_fontdiet/autox_fontdiet_v0.14.zip",
