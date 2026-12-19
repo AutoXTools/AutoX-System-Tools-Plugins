@@ -1,25 +1,9 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-19T02:14:16.780Z",
-  "updated_epoch": 1797646456,
+  "updated_at": "2026-12-19T02:14:19.269Z",
+  "updated_epoch": 1797646459,
   "packages": [
-    {
-      "id": "disclaimer",
-      "title": "Remove Disclaimer",
-      "subtitle": "No more disclaimer at boot",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.31",
-      "size": 36593,
-      "md5": "36f73e07634de4e8191ccda001b36ae9",
-      "sha256": "5ad75ce5fcae8a7d7721540f9deb4629b9e0b6a8998402e97412674c751c0c6a",
-      "download_path": "autox_disclaimer.zip",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_disclaimer.zip",
-      "target": "autox_disclaimer.sh",
-      "status": "AVAILABLE"
-    },
     {
       "id": "ota_handler",
       "title": "OTA Tools",
