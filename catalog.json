@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-19T18:49:33.723Z",
-  "updated_epoch": 1797707814,
+  "updated_at": "2026-12-19T19:17:08.398Z",
+  "updated_epoch": 1797707828,
   "packages": [
     {
       "id": "dvdcdtv",
@@ -11,8 +11,8 @@
       "author": "AutoX",
       "category": "trim",
       "version": "0.22",
-      "size": 45849,
-      "md5": "fc6864bae0368fca1b6aa1bce8b0550d",
+      "size": 46006,
+      "md5": "147bdfe3971d9cd98dce53e4a9b301e8",
       "sha256": "1a3b21dd02906b3f2604625e800a95163eca7d0f26e8e11e65dc4d2d18a3c883",
       "download_path": "autox_dvdcdtv.zip",
       "min_cmu_fw": "74.00.324",
