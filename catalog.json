@@ -1,25 +1,9 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-18T23:28:14.885Z",
-  "updated_epoch": 1797636888,
+  "updated_at": "2026-12-19T00:56:37.839Z",
+  "updated_epoch": 1797641797,
   "packages": [
-    {
-      "id": "zoom",
-      "title": "Zoom Zoom",
-      "subtitle": "Faster boot 3-5sec",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.12",
-      "size": 393894,
-      "md5": "8676d61ab3e44aa0d45e167a417b0cf3",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_zoom.zip",
-      "target": "autox_zoom.sh",
-      "status": "AVAILABLE",
-      "download_path": "autox_zoom.zip",
-      "sha256": "202f7039187dee802d60f3d9a4bb77b42b6b8962937798533b119ec14a90aedb"
-    },
     {
       "id": "acp",
       "title": "Disable Apple CarPlay",
