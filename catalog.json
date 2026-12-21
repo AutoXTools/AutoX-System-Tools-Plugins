@@ -2,7 +2,7 @@
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
   "updated_at": "2026-12-21T20:20:01.125Z",
-  "updated_epoch": 1797896048,
+  "updated_epoch": 1797896121,
   "packages": [
     {
       "id": "stitcher",
@@ -87,6 +87,23 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_disclaimer.zip",
       "target": "autox_disclaimer.sh",
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "hdtraffic",
+      "title": "Disable HD Traffic App",
+      "subtitle": "Disables HD Radio Traffic Map App",
+      "short_description": "Turns off the HD Radio Traffic Map app and removes its entry from the CMU menus. Its background service no longer starts. A reboot is needed for this to take effect.",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.15",
+      "size": 28613,
+      "md5": "f83499b4ebd1a3bdfd2f43af68430cca",
+      "sha256": "d419e05a98e976cfa605ec37008d2fe14812aa2a08a9a5f8bb2fb102da77810f",
+      "download_path": "autox_hdtraffic.zip",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_hdtraffic.zip",
+      "target": "autox_hdtraffic.sh",
       "status": "AVAILABLE"
     }
   ]
