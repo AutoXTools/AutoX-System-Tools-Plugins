@@ -2,7 +2,7 @@
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
   "updated_at": "2026-12-21T20:20:01.125Z",
-  "updated_epoch": 1797896380,
+  "updated_epoch": 1797896419,
   "packages": [
     {
       "id": "stitcher",
@@ -138,6 +138,23 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_pandora.zip",
       "target": "autox_pandora.sh",
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "ssh",
+      "title": "Enable SSH",
+      "subtitle": "Uses port 36000",
+      "short_description": "Starts an SSH server on port 36000 that gives root shell access. Turn it off when you are not using it. No reboot is needed.",
+      "author": "AutoX",
+      "category": "access",
+      "version": "0.25",
+      "size": 29301,
+      "md5": "ec48efa06bc55c3a5158457afa7d1ff0",
+      "sha256": "bc8f18edb3fe57abdf96bf9eb36c1cc3e4827dad5b955e6c33ca955c1fdd1e24",
+      "download_path": "autox_ssh.zip",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_ssh.zip",
+      "target": "autox_ssh.sh",
       "status": "AVAILABLE"
     }
   ]
