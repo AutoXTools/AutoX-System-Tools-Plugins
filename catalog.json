@@ -2,7 +2,7 @@
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
   "updated_at": "2026-12-21T20:20:01.125Z",
-  "updated_epoch": 1797896419,
+  "updated_epoch": 1797896448,
   "packages": [
     {
       "id": "stitcher",
@@ -155,6 +155,23 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_ssh.zip",
       "target": "autox_ssh.sh",
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "touchscreen",
+      "title": "Touchscreen Access",
+      "subtitle": "Touchscreen use while driving",
+      "short_description": "Allows touchscreen use while the car is moving by disabling the at-speed lockout. A reboot is needed for this to take effect.",
+      "author": "AutoX",
+      "category": "access",
+      "version": "0.15",
+      "size": 20408,
+      "md5": "fe35bac74bf39f8b910e250a7a1a2319",
+      "sha256": "e5a6d61691ef4777fa19e4ddcf094824baef7be2125e5bfded5bfca83d5bbe15",
+      "download_path": "autox_touchscreen.zip",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_touchscreen.zip",
+      "target": "autox_touchscreen.sh",
       "status": "AVAILABLE"
     }
   ]
