@@ -2,7 +2,7 @@
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
   "updated_at": "2026-12-21T20:20:01.125Z",
-  "updated_epoch": 1797896298,
+  "updated_epoch": 1797896380,
   "packages": [
     {
       "id": "stitcher",
@@ -121,6 +121,23 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_nolog.zip",
       "target": "autox_nolog.sh",
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "pandora",
+      "title": "Disable Pandora",
+      "subtitle": "Disables Pandora service startup",
+      "short_description": "Removes the Pandora app from the CMU menus and stops its services from starting at boot for a better boot experience. A reboot is needed for this to take effect.",
+      "author": "AutoX",
+      "category": "trim",
+      "version": "0.17",
+      "size": 22967,
+      "md5": "b8fe957cd294f400eed93121404ebd78",
+      "sha256": "5d499e9a906487ce1a7ae521a8d4f3de6bf551857579900618364d1e7b5d6d35",
+      "download_path": "autox_pandora.zip",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_pandora.zip",
+      "target": "autox_pandora.sh",
       "status": "AVAILABLE"
     }
   ]
