@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-21T20:20:01.125Z",
-  "updated_epoch": 1797952384,
+  "updated_at": "2026-12-22T15:13:31.183Z",
+  "updated_epoch": 1797952411,
   "packages": [
     {
       "id": "stitcher",
@@ -233,8 +233,8 @@
       "author": "AutoX",
       "category": "core",
       "version": "0.19",
-      "size": 32303,
-      "md5": "b44e88bf5c4bd7ee004949feaabd5b84",
+      "size": 32460,
+      "md5": "0f4b3e2e5660a761cc99fa0dac937b93",
       "sha256": "ff2fe150b076be37cc49fc492b314ea22fa45db413a7c460875ffdeea3dcba76",
       "download_path": "autox_console.zip",
       "min_cmu_fw": "74.00.324",
