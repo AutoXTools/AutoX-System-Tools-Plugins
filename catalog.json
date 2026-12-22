@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-22T21:42:51.448Z",
-  "updated_epoch": 1797975771,
+  "updated_at": "2026-12-22T21:43:35.530Z",
+  "updated_epoch": 1797975815,
   "packages": [
     {
       "id": "ssh",
@@ -151,16 +151,23 @@
       "subtitle": "Reduces logging, keeps errors",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.14",
-      "size": 23711,
-      "md5": "b99c024c86b92396e35a6be0841a4bc8",
+      "version": "0.16",
+      "size": 22546,
+      "md5": "77150cf1a9053910a54de4177a3be485",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_nolog.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_nolog.sh",
       "status": "AVAILABLE",
       "download_path": "autox_nolog.zip",
-      "sha256": "f9249c6a4855b4588da09980e28ccc38d68ec320f0888fc7564d7113b4d9d51b",
+      "sha256": "d1a7add099e062d04028c7f30902ac4adce97d447e6037328f805cf29f4d997f",
       "versions": [
+        {
+          "version": "0.16",
+          "path": "archive/autox_nolog/autox_nolog_v0.16.zip",
+          "sha256": "d1a7add099e062d04028c7f30902ac4adce97d447e6037328f805cf29f4d997f",
+          "released_at": "2026-12-22T21:43:35.530Z",
+          "notes": ""
+        },
         {
           "version": "0.14",
           "path": "archive/autox_nolog/autox_nolog_v0.14.zip",
