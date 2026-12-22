@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-22T21:47:58.962Z",
-  "updated_epoch": 1797976078,
+  "updated_at": "2026-12-22T21:48:37.464Z",
+  "updated_epoch": 1797976117,
   "packages": [
     {
       "id": "ssh",
@@ -257,16 +257,23 @@
       "subtitle": "Improve bootup experience",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.16",
-      "size": 25183,
-      "md5": "f81772a0a68d5016bdf0f313edcea9c5",
+      "version": "0.18",
+      "size": 24057,
+      "md5": "d88bff0fd1610cca95f3227c538b20a1",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_xm.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_xm.sh",
       "status": "AVAILABLE",
       "download_path": "autox_xm.zip",
-      "sha256": "15aed7f28d05462dd975afa0f29bd7552fc0a0c19f161733268598f299643514",
+      "sha256": "7796b7f615362ebf1f9456dbba832a6d2ce53b916331896d8a936a16d05f1ee4",
       "versions": [
+        {
+          "version": "0.18",
+          "path": "archive/autox_xm/autox_xm_v0.18.zip",
+          "sha256": "7796b7f615362ebf1f9456dbba832a6d2ce53b916331896d8a936a16d05f1ee4",
+          "released_at": "2026-12-22T21:48:37.464Z",
+          "notes": ""
+        },
         {
           "version": "0.16",
           "path": "archive/autox_xm/autox_xm_v0.16.zip",
