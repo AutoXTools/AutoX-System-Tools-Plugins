@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-22T21:42:48.772Z",
-  "updated_epoch": 1797975768,
+  "updated_at": "2026-12-22T21:42:51.448Z",
+  "updated_epoch": 1797975771,
   "packages": [
     {
       "id": "stitcher",
@@ -189,23 +189,6 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_wifi.zip",
       "target": "autox_wifi.sh",
-      "status": "AVAILABLE"
-    },
-    {
-      "id": "fontdiet",
-      "title": "Disable Unused Fonts",
-      "subtitle": "Choose to reduce loaded fonts",
-      "short_description": "Loads a smaller set of fonts to free up memory and has a better system experience.  A reboot is needed for this to take effect.",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.20",
-      "size": 53237,
-      "md5": "84442d50d3ffff6aeb5af9fa18be4d7b",
-      "sha256": "aaff4f69070ee122d6c7f2ed92f49b0e46078758540ce198c07ded8609f58001",
-      "download_path": "autox_fontdiet.zip",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_fontdiet.zip",
-      "target": "autox_fontdiet.sh",
       "status": "AVAILABLE"
     }
   ]
