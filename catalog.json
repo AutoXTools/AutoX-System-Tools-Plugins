@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-22T21:41:38.423Z",
-  "updated_epoch": 1797975698,
+  "updated_at": "2026-12-22T21:42:00.769Z",
+  "updated_epoch": 1797975720,
   "packages": [
     {
       "id": "stitcher",
@@ -206,23 +206,6 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_wifi.zip",
       "target": "autox_wifi.sh",
-      "status": "AVAILABLE"
-    },
-    {
-      "id": "dvdcdtv",
-      "title": "Disable DVD, CD & TV",
-      "subtitle": "Choose which to disable",
-      "short_description": "Ability to turn off CD, DVD and or TV for the hardware your car may not have.  Improves the system experience. A reboot is needed for this to take effect.",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.25",
-      "size": 47625,
-      "md5": "ba69b98b4f579fff646360f68883f15f",
-      "sha256": "6d3c1e71d29a43737aa75abbe13dd889e4a7ac519a0ef2442c3c0fffbe781a6a",
-      "download_path": "autox_dvdcdtv.zip",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_dvdcdtv.zip",
-      "target": "autox_dvdcdtv.sh",
       "status": "AVAILABLE"
     },
     {
