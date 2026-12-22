@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-22T21:47:24.350Z",
-  "updated_epoch": 1797976044,
+  "updated_at": "2026-12-22T21:47:58.962Z",
+  "updated_epoch": 1797976078,
   "packages": [
     {
       "id": "ssh",
@@ -469,16 +469,23 @@
       "subtitle": "Config in OTA Tools",
       "author": "AutoX",
       "category": "core",
-      "version": "0.26",
-      "size": 57586,
-      "md5": "64b4ac3fa30c76b1774a2ffc70d124c1",
+      "version": "0.28",
+      "size": 57882,
+      "md5": "e2f471ffc94c8d8c63d9152ec6fd22cb",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_wifi.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_wifi.sh",
       "status": "AVAILABLE",
       "download_path": "autox_wifi.zip",
-      "sha256": "9b789be9f1c2b385b4c3dc58017f1b221aadd26d1f30e437a6c003ad0afd5ece",
+      "sha256": "0802793a58a1184059ec63db5056b2b7fb525b2433bdb557a81c03fbe6e391c3",
       "versions": [
+        {
+          "version": "0.28",
+          "path": "archive/autox_wifi/autox_wifi_v0.28.zip",
+          "sha256": "0802793a58a1184059ec63db5056b2b7fb525b2433bdb557a81c03fbe6e391c3",
+          "released_at": "2026-12-22T21:47:58.962Z",
+          "notes": ""
+        },
         {
           "version": "0.26",
           "path": "archive/autox_wifi/autox_wifi_v0.26.zip",
