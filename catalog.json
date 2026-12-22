@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-22T15:13:34.269Z",
-  "updated_epoch": 1797952414,
+  "updated_at": "2026-12-22T21:39:07.634Z",
+  "updated_epoch": 1797975547,
   "packages": [
     {
       "id": "ssh",
@@ -91,16 +91,23 @@
       "subtitle": "Discontinued service",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.19",
-      "size": 23341,
-      "md5": "7bf2a64d66f9c48b155d793b0c8573a2",
+      "version": "0.21",
+      "size": 22185,
+      "md5": "f8b4bb75555cfe511ba5ec013aa5e79e",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_aha.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_aha.sh",
       "status": "AVAILABLE",
       "download_path": "autox_aha.zip",
-      "sha256": "840898561caa6e46e782ce8f558441bae11fc6512ee75e8c40ee121edc0886dc",
+      "sha256": "6ffd1b36bdf2b4d6b0e97547defab1e47a9a6ce34c4ae7482abb820c59690b5c",
       "versions": [
+        {
+          "version": "0.21",
+          "path": "archive/autox_aha/autox_aha_v0.21.zip",
+          "sha256": "6ffd1b36bdf2b4d6b0e97547defab1e47a9a6ce34c4ae7482abb820c59690b5c",
+          "released_at": "2026-12-22T21:39:07.634Z",
+          "notes": ""
+        },
         {
           "version": "0.19",
           "path": "archive/autox_aha/autox_aha_v0.19.zip",
