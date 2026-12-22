@@ -2,7 +2,7 @@
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
   "updated_at": "2026-12-21T20:20:01.125Z",
-  "updated_epoch": 1797952277,
+  "updated_epoch": 1797952384,
   "packages": [
     {
       "id": "stitcher",
@@ -240,6 +240,23 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_console.zip",
       "target": "autox_console.sh",
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "drive",
+      "title": "Drive Tools",
+      "subtitle": "System disk and memory checks",
+      "short_description": "Shows how much space is used on the CMU, SD card and USB drives, and can run a read check on the internal memory.",
+      "author": "AutoX",
+      "category": "core",
+      "version": "0.18",
+      "size": 47798,
+      "md5": "f235b2cb8f63e01bd495163bc11af224",
+      "sha256": "18f7465fdd667cee15b1b1623a22fd899dfff539d2fcd8bbe492fbcade72ff4b",
+      "download_path": "autox_drive.zip",
+      "min_cmu_fw": "74.00.324",
+      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_drive.zip",
+      "target": "autox_drive.sh",
       "status": "AVAILABLE"
     }
   ]
