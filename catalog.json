@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-22T21:47:56.360Z",
-  "updated_epoch": 1797976076,
+  "updated_at": "2026-12-22T21:47:58.962Z",
+  "updated_epoch": 1797976078,
   "packages": [
     {
       "id": "acp",
@@ -53,23 +53,6 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_zoom.zip",
       "target": "autox_zoom.sh",
-      "status": "AVAILABLE"
-    },
-    {
-      "id": "wifi",
-      "title": "Enable Wi-Fi",
-      "subtitle": "Config in OTA Tools",
-      "short_description": "Connects the CMU to a Wi-Fi network or a phone hotspot, which plugin downloads and updates use. Settings are in OTA Tools.",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.28",
-      "size": 57913,
-      "md5": "594ac75d97198bfc3e42d085de3f1c54",
-      "sha256": "f22ca5d37c65a4dae71c5aba45db41783de9bf32ad6181aa874ec2e5c9505cd4",
-      "download_path": "autox_wifi.zip",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_wifi.zip",
-      "target": "autox_wifi.sh",
       "status": "AVAILABLE"
     }
   ]
