@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-22T21:39:07.634Z",
-  "updated_epoch": 1797975547,
+  "updated_at": "2026-12-22T21:40:01.147Z",
+  "updated_epoch": 1797975601,
   "packages": [
     {
       "id": "ssh",
@@ -459,16 +459,23 @@
       "subtitle": "Improved Wi-Fi stability.",
       "author": "AutoX",
       "category": "core",
-      "version": "0.16",
-      "size": 31162,
-      "md5": "fc0b11cbf3d85fcd1d355698702732a2",
+      "version": "0.18",
+      "size": 31396,
+      "md5": "8df6807c0d875726a89e89c863307af4",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_btquiet.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_btquiet.sh",
       "status": "AVAILABLE",
       "download_path": "autox_btquiet.zip",
-      "sha256": "5cafd028f090045bb7d0c9268cae755c5c39a5168b0ce9f36b80e9011a852cec",
+      "sha256": "02ce9b6358d83a5e4069204dd489902d86191664b7afdb501a694cf7b9d69a62",
       "versions": [
+        {
+          "version": "0.18",
+          "path": "archive/autox_btquiet/autox_btquiet_v0.18.zip",
+          "sha256": "02ce9b6358d83a5e4069204dd489902d86191664b7afdb501a694cf7b9d69a62",
+          "released_at": "2026-12-22T21:40:01.147Z",
+          "notes": ""
+        },
         {
           "version": "0.16",
           "path": "archive/autox_btquiet/autox_btquiet_v0.16.zip",
