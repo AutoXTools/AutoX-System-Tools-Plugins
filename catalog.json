@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-22T21:44:13.371Z",
-  "updated_epoch": 1797975853,
+  "updated_at": "2026-12-22T21:44:44.649Z",
+  "updated_epoch": 1797975884,
   "packages": [
     {
       "id": "stitcher",
@@ -104,23 +104,6 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_zoom.zip",
       "target": "autox_zoom.sh",
-      "status": "AVAILABLE"
-    },
-    {
-      "id": "recovery",
-      "title": "System Recovery Tools",
-      "subtitle": "Recovery and bootloop prevention",
-      "short_description": "Turns off plugins step by step if the CMU keeps crashing at startup, so it can boot again. It never deletes a plugin.",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.34",
-      "size": 389932,
-      "md5": "327786175e19eb24f7bf3c910c200152",
-      "sha256": "84593fd009a43b3f39ce1325a529079ee863822c410b9934cae65a8a1cad1aec",
-      "download_path": "autox_recovery.zip",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_recovery.zip",
-      "target": "autox_recovery.sh",
       "status": "AVAILABLE"
     },
     {
