@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-22T21:40:27.690Z",
-  "updated_epoch": 1797975627,
+  "updated_at": "2026-12-22T21:40:47.930Z",
+  "updated_epoch": 1797975647,
   "packages": [
     {
       "id": "ssh",
@@ -526,20 +526,27 @@
     },
     {
       "id": "console",
-      "title": "Console",
+      "title": "Console Log Viewer",
       "subtitle": "Service log viewer",
       "author": "AutoX",
       "category": "core",
-      "version": "0.19",
-      "size": 32429,
-      "md5": "5774e108963c4382f83f7ef5c345fa4a",
+      "version": "0.20",
+      "size": 32529,
+      "md5": "b0de1445b97e71d70c0fe0832bbef127",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_console.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_console.sh",
       "status": "AVAILABLE",
       "download_path": "autox_console.zip",
-      "sha256": "13e8b2ba24f38d2245290cda214ea0728f31f11d982a544c3421927b3e18c969",
+      "sha256": "ec58f427ef4f077dabc7990aa4d737787c1e87fae3fd1982de3f6f4c7f28f94e",
       "versions": [
+        {
+          "version": "0.20",
+          "path": "archive/autox_console/autox_console_v0.20.zip",
+          "sha256": "ec58f427ef4f077dabc7990aa4d737787c1e87fae3fd1982de3f6f4c7f28f94e",
+          "released_at": "2026-12-22T21:40:47.930Z",
+          "notes": ""
+        },
         {
           "version": "0.19",
           "path": "archive/autox_console/autox_console_v0.19.zip",
