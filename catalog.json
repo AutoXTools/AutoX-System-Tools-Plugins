@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-22T21:43:54.535Z",
-  "updated_epoch": 1797975834,
+  "updated_at": "2026-12-22T21:44:13.371Z",
+  "updated_epoch": 1797975853,
   "packages": [
     {
       "id": "ssh",
@@ -696,16 +696,23 @@
       "subtitle": "Disables Pandora service startup",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.15",
-      "size": 24274,
-      "md5": "042c1e0b286ef80f6b3a7f05d9d62cb7",
+      "version": "0.17",
+      "size": 23093,
+      "md5": "5e0e5f7de4cd5bbb0a2563cc7011e902",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_pandora.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_pandora.sh",
       "status": "AVAILABLE",
       "download_path": "autox_pandora.zip",
-      "sha256": "825c63bd48a2d880ceffb5c3c528d94334580ca08b8e3d5e3b2f8d024fd3aa1d",
+      "sha256": "df3629bb64be7c6a121bb8bf86fa4ef7196a5b976ff8a80a784a09a111161a5c",
       "versions": [
+        {
+          "version": "0.17",
+          "path": "archive/autox_pandora/autox_pandora_v0.17.zip",
+          "sha256": "df3629bb64be7c6a121bb8bf86fa4ef7196a5b976ff8a80a784a09a111161a5c",
+          "released_at": "2026-12-22T21:44:13.371Z",
+          "notes": ""
+        },
         {
           "version": "0.15",
           "path": "archive/autox_pandora/autox_pandora_v0.15.zip",
