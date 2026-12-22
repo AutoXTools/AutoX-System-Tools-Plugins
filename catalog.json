@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-22T15:13:34.269Z",
-  "updated_epoch": 1797973077,
+  "updated_at": "2026-12-22T21:39:04.134Z",
+  "updated_epoch": 1797975544,
   "packages": [
     {
       "id": "stitcher",
@@ -46,8 +46,8 @@
       "author": "AutoX",
       "category": "trim",
       "version": "0.21",
-      "size": 22059,
-      "md5": "7b62739d1524f7d389bdb5e9851faffe",
+      "size": 22216,
+      "md5": "4a524a3148ec3ecc434d97af2907a682",
       "sha256": "bc8ec7768e93bb038a02912c187ed6bdd34fc21d5175fe1a244944ccc702fd5a",
       "download_path": "autox_aha.zip",
       "min_cmu_fw": "74.00.324",
