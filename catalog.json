@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-22T21:43:52.094Z",
-  "updated_epoch": 1797975832,
+  "updated_at": "2026-12-22T21:43:54.535Z",
+  "updated_epoch": 1797975834,
   "packages": [
     {
       "id": "stitcher",
@@ -121,23 +121,6 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_zoom.zip",
       "target": "autox_zoom.sh",
-      "status": "AVAILABLE"
-    },
-    {
-      "id": "ota_handler",
-      "title": "Plugin Tools (OTA)",
-      "subtitle": "Plugin Handler (WiFi/HS/USB)",
-      "short_description": "Installs, updates and removes plugins over Wi-Fi, a device hotspot or a USB drive. Open it from the OTA icon at the top of the dashboard.",
-      "author": "AutoX",
-      "category": "core",
-      "version": "0.25",
-      "size": 54207,
-      "md5": "7ff334210a994d760ff819cafcf9cbae",
-      "sha256": "04615da43b5d69fafa65e00f51d8b43afb4e9b42178d15dbdd92cbd72b63a710",
-      "download_path": "autox_ota_handler.zip",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_ota_handler.zip",
-      "target": "autox_ota_handler.sh",
       "status": "AVAILABLE"
     },
     {
