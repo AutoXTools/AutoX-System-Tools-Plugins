@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-22T21:40:25.610Z",
-  "updated_epoch": 1797975625,
+  "updated_at": "2026-12-22T21:40:27.690Z",
+  "updated_epoch": 1797975627,
   "packages": [
     {
       "id": "stitcher",
@@ -36,23 +36,6 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_acp.zip",
       "target": "autox_acp.sh",
-      "status": "AVAILABLE"
-    },
-    {
-      "id": "camwarn",
-      "title": "Hide Camera Warning",
-      "subtitle": "Hide reverse camera text",
-      "short_description": "Hides the Please Check Surroundings For Safety text on the reverse camera. The camera image itself is not changed. A reboot is needed for this to take effect.",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.19",
-      "size": 18496,
-      "md5": "85441eee26fbfa967bdd69d1c6ce7182",
-      "sha256": "9245ba741a25da6a9f63d5f4c6acac34bf21ce761b797a2c9dcafb6bf5cd0fc9",
-      "download_path": "autox_camwarn.zip",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_camwarn.zip",
-      "target": "autox_camwarn.sh",
       "status": "AVAILABLE"
     },
     {
