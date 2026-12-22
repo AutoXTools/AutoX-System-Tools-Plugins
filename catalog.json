@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Prerelease-Branch",
-  "updated_at": "2026-12-22T21:39:04.134Z",
-  "updated_epoch": 1797975544,
+  "updated_at": "2026-12-22T21:39:07.634Z",
+  "updated_epoch": 1797975547,
   "packages": [
     {
       "id": "stitcher",
@@ -36,23 +36,6 @@
       "min_cmu_fw": "74.00.324",
       "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_acp.zip",
       "target": "autox_acp.sh",
-      "status": "AVAILABLE"
-    },
-    {
-      "id": "aha",
-      "title": "Remove Aha",
-      "subtitle": "Discontinued service",
-      "short_description": "Removes the discontinued Aha service and its entry from the CMU menus. Its background services no longer start. A reboot is needed for this to take effect.",
-      "author": "AutoX",
-      "category": "trim",
-      "version": "0.21",
-      "size": 22216,
-      "md5": "4a524a3148ec3ecc434d97af2907a682",
-      "sha256": "bc8ec7768e93bb038a02912c187ed6bdd34fc21d5175fe1a244944ccc702fd5a",
-      "download_path": "autox_aha.zip",
-      "min_cmu_fw": "74.00.324",
-      "script_url": "https://raw.githubusercontent.com/AutoXTools/AutoX-System-Tools-Plugins/Prerelease-Branch/autox_aha.zip",
-      "target": "autox_aha.sh",
       "status": "AVAILABLE"
     },
     {
