@@ -1,8 +1,8 @@
 {
   "repository": "AutoXTools/AutoX-System-Tools-Plugins",
   "branch": "Release-Branch",
-  "updated_at": "2026-12-22T21:46:43.110Z",
-  "updated_epoch": 1797976003,
+  "updated_at": "2026-12-22T21:47:04.028Z",
+  "updated_epoch": 1797976024,
   "packages": [
     {
       "id": "ssh",
@@ -204,16 +204,23 @@
       "subtitle": "Discontinued service",
       "author": "AutoX",
       "category": "trim",
-      "version": "0.18",
-      "size": 25096,
-      "md5": "5dfdf0ddfdb29bc5f9699d60c394700c",
+      "version": "0.20",
+      "size": 25468,
+      "md5": "fe46dd295b68c678d1292852916f2c41",
       "min_cmu_fw": "74.00.324",
       "script_url": "plugins/autox_stitcher.sh",
       "target": "/tmp/mnt/data_persist/autox/plugins/autox_stitcher.sh",
       "status": "AVAILABLE",
       "download_path": "autox_stitcher.zip",
-      "sha256": "d989aa93e2f1c00f4cd936112acca886c7c9cfcb331af44a16f6e186fd08666e",
+      "sha256": "4bed00e856e732adfa0454cdb9c4588515efadc0948c582894a66c5a9cb57416",
       "versions": [
+        {
+          "version": "0.20",
+          "path": "archive/autox_stitcher/autox_stitcher_v0.20.zip",
+          "sha256": "4bed00e856e732adfa0454cdb9c4588515efadc0948c582894a66c5a9cb57416",
+          "released_at": "2026-12-22T21:47:04.028Z",
+          "notes": ""
+        },
         {
           "version": "0.18",
           "path": "archive/autox_stitcher/autox_stitcher_v0.18.zip",
